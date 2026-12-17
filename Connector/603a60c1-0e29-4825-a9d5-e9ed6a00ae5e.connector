@@ -24,7 +24,7 @@
       }
     },
     "workflowId": "81486ea4-cc2e-49f3-b2f3-634b244cc0d8",
-    "enabled": true,
+    "enabled": false,
     "workspaceId": "aa657e8d-1349-4e54-a337-61ea8e915bba",
     "resourceId": "603a60c1-0e29-4825-a9d5-e9ed6a00ae5e",
     "name": "603a60c1-0e29-4825-a9d5-e9ed6a00ae5e"
