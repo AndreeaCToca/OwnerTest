@@ -12,6 +12,11 @@
         "name": "DefaultKey",
         "expirationDate": "2027-12-16T08:43:56Z",
         "key": "be98ad13-774b-4520-aa31-0957dd5bae1b"
+      },
+      {
+        "name": "toca.app.c716a5c9-d995-4b6b-9b1d-b579228f3b36",
+        "expirationDate": "2100-01-01T00:00:00Z",
+        "key": "526725ef-3606-4c77-9d35-9c14a51c62aa"
       }
     ],
     "inputs": [

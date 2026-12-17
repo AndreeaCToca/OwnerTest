@@ -1,0 +1,1101 @@
+{
+  "metadata": {
+    "id": "d7811b4b-92be-430d-8807-890effd6de86",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "pageId": "d7811b4b-92be-430d-8807-890effd6de86",
+    "dashBoardId": "6b23a30ba0481e9943759e87",
+    "title": "My Account",
+    "layout": {
+      "version": "2",
+      "rootComponentId": "7e64a6d6-5135-4e49-ba48-eaebd7f73c69",
+      "components": {
+        "7e64a6d6-5135-4e49-ba48-eaebd7f73c69": {
+          "definitionId": "@tocabot/app/page-root",
+          "id": "7e64a6d6-5135-4e49-ba48-eaebd7f73c69",
+          "options": {},
+          "slots": {
+            "root": [
+              "de089e7b-a0cb-42bf-9d25-80456323394c"
+            ]
+          },
+          "classes": {
+            "root": []
+          },
+          "name": "undefined_WYYz"
+        },
+        "de089e7b-a0cb-42bf-9d25-80456323394c": {
+          "definitionId": "09e81fb3-2102-4f65-94f9-b710ce98facf",
+          "id": "de089e7b-a0cb-42bf-9d25-80456323394c",
+          "name": "Flex Layout_yGgZ",
+          "slots": {
+            "root": [
+              "c29efcb8-cd95-4392-922a-0e70b1d9cce0",
+              "2919f8b4-1e16-477b-ad9a-7ac0e2ff4ed4"
+            ]
+          },
+          "options": {
+            "spaceBetween": 0,
+            "align": "stretch",
+            "justify": "start",
+            "direction": 1
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "c29efcb8-cd95-4392-922a-0e70b1d9cce0": {
+          "definitionId": "f216e14a-dc5a-49fd-bf7e-a8dec9b18b66",
+          "id": "c29efcb8-cd95-4392-922a-0e70b1d9cce0",
+          "name": "Paper_Arfj",
+          "slots": {
+            "root": [
+              "f2fd625c-6756-42b0-8e9c-46b3ac30b8bc",
+              "fd7be603-245c-45b9-a22a-33b2fb567695"
+            ]
+          },
+          "options": {
+            "elevation": 1,
+            "square": false,
+            "variant": "elevation"
+          },
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "m-8",
+              "p-8"
+            ]
+          }
+        },
+        "2919f8b4-1e16-477b-ad9a-7ac0e2ff4ed4": {
+          "definitionId": "f216e14a-dc5a-49fd-bf7e-a8dec9b18b66",
+          "id": "2919f8b4-1e16-477b-ad9a-7ac0e2ff4ed4",
+          "name": "Paper_okmr",
+          "slots": {
+            "root": [
+              "19a554c0-7bf0-48f0-9056-f5a03338d367",
+              "6373441e-b2f4-41d5-a536-ed2110533b8f"
+            ]
+          },
+          "options": {
+            "elevation": 1,
+            "square": false,
+            "variant": "elevation"
+          },
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "my-0",
+              "mx-8",
+              "p-8"
+            ]
+          }
+        },
+        "f2fd625c-6756-42b0-8e9c-46b3ac30b8bc": {
+          "definitionId": "503baa9f-7d16-4115-9265-b59576aa1d6f",
+          "id": "f2fd625c-6756-42b0-8e9c-46b3ac30b8bc",
+          "name": "Text_oMqT",
+          "slots": {},
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022:[{\u0022key\u0022:\u0022672td\u0022,\u0022text\u0022:\u0022My Account\u0022,\u0022type\u0022:\u0022header-four\u0022,\u0022depth\u0022:0,\u0022inlineStyleRanges\u0022:[],\u0022entityRanges\u0022:[],\u0022data\u0022:{}}],\u0022entityMap\u0022:{}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "f2fd625c-6756-42b0-8e9c-46b3ac30b8bc_setValue"
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "fd7be603-245c-45b9-a22a-33b2fb567695": {
+          "definitionId": "09e81fb3-2102-4f65-94f9-b710ce98facf",
+          "id": "fd7be603-245c-45b9-a22a-33b2fb567695",
+          "name": "Flex Layout_GONc",
+          "slots": {
+            "root": [
+              "a39754f0-afcf-4778-9be4-e9cff82e2482",
+              "1a4908e1-55f3-46d5-994c-7f5b85f39183"
+            ]
+          },
+          "options": {
+            "spaceBetween": 0,
+            "align": "stretch",
+            "justify": "start",
+            "direction": 0
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "a39754f0-afcf-4778-9be4-e9cff82e2482": {
+          "definitionId": "09e81fb3-2102-4f65-94f9-b710ce98facf",
+          "id": "a39754f0-afcf-4778-9be4-e9cff82e2482",
+          "name": "Flex Layout_yCTo",
+          "slots": {
+            "root": [
+              "374de9de-c42d-45f3-b0e9-6695bf28462d",
+              "d5660fbc-dfe6-4ef7-b2c2-38f90f561074"
+            ]
+          },
+          "options": {
+            "spaceBetween": 0,
+            "align": "stretch",
+            "justify": "start",
+            "direction": 1
+          },
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "p-0",
+              "w-1/6"
+            ]
+          }
+        },
+        "374de9de-c42d-45f3-b0e9-6695bf28462d": {
+          "definitionId": "cd76f25c-687a-46c8-b2d7-5bd323b64545",
+          "id": "374de9de-c42d-45f3-b0e9-6695bf28462d",
+          "name": "Image_TPJx",
+          "slots": {},
+          "options": {
+            "width": "200",
+            "src": "data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgLTk2MCA5NjAgOTYwIiB3aWR0aD0iMjQiPjxwYXRoIGQ9Ik00ODAtNDgwcS02NiAwLTExMy00N3QtNDctMTEzcTAtNjYgNDctMTEzdDExMy00N3E2NiAwIDExMyA0N3Q0NyAxMTNxMCA2Ni00NyAxMTN0LTExMyA0N1pNMTYwLTE2MHYtMTEycTAtMzQgMTcuNS02Mi41VDIyNC0zNzhxNjItMzEgMTI2LTQ2LjVUNDgwLTQ0MHE2NiAwIDEzMCAxNS41VDczNi0zNzhxMjkgMTUgNDYuNSA0My41VDgwMC0yNzJ2MTEySDE2MFptODAtODBoNDgwdi0zMnEwLTExLTUuNS0yMFQ3MDAtMzA2cS01NC0yNy0xMDktNDAuNVQ0ODAtMzYwcS01NiAwLTExMSAxMy41VDI2MC0zMDZxLTkgNS0xNC41IDE0dC01LjUgMjB2MzJabTI0MC0zMjBxMzMgMCA1Ni41LTIzLjVUNTYwLTY0MHEwLTMzLTIzLjUtNTYuNVQ0ODAtNzIwcS0zMyAwLTU2LjUgMjMuNVQ0MDAtNjQwcTAgMzMgMjMuNSA1Ni41VDQ4MC01NjBabTAtODBabTAgNDAwWiIvPjwvc3ZnPg=="
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "d5660fbc-dfe6-4ef7-b2c2-38f90f561074": {
+          "definitionId": "503baa9f-7d16-4115-9265-b59576aa1d6f",
+          "id": "d5660fbc-dfe6-4ef7-b2c2-38f90f561074",
+          "name": "Text_HfiQ",
+          "slots": {},
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022:[{\u0022key\u0022:\u00221frt2\u0022,\u0022text\u0022:\u0022Username\u0022,\u0022type\u0022:\u0022header-five\u0022,\u0022depth\u0022:0,\u0022inlineStyleRanges\u0022:[],\u0022entityRanges\u0022:[{\u0022offset\u0022:0,\u0022length\u0022:8,\u0022key\u0022:0}],\u0022data\u0022:{\u0022alignment\u0022:\u0022center\u0022}}],\u0022entityMap\u0022:{\u00220\u0022:{\u0022type\u0022:\u0022DATACHIP\u0022,\u0022mutability\u0022:\u0022IMMUTABLE\u0022,\u0022data\u0022:{\u0022datachip\u0022:{\u0022type\u0022:\u0022userData\u0022,\u0022column\u0022:\u0022username\u0022,\u0022name\u0022:\u0022Username\u0022,\u0022subscribeToChanges\u0022:true,\u0022path\u0022:\u0022\u0022}}}}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "d5660fbc-dfe6-4ef7-b2c2-38f90f561074_setValue"
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "1a4908e1-55f3-46d5-994c-7f5b85f39183": {
+          "definitionId": "09e81fb3-2102-4f65-94f9-b710ce98facf",
+          "id": "1a4908e1-55f3-46d5-994c-7f5b85f39183",
+          "name": "Flex Layout_aDaz",
+          "slots": {
+            "root": [
+              "2c39f065-58e1-4fd1-b903-7aa130d38dd8",
+              "c4ba4e9e-65ae-401e-aa50-572f8c459846",
+              "4a971208-14ba-4650-add0-7fcda51002e9"
+            ]
+          },
+          "options": {
+            "spaceBetween": 0,
+            "align": "stretch",
+            "justify": "start",
+            "direction": 1
+          },
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "w-full",
+              "p-6"
+            ]
+          }
+        },
+        "47d2daf6-caed-4770-b63f-bef0c07db55d": {
+          "definitionId": "82ce0ff7-4aa8-45ee-8483-0a0d52d343b3",
+          "id": "47d2daf6-caed-4770-b63f-bef0c07db55d",
+          "name": "Text_oTWZ",
+          "slots": {},
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022:[{\u0022key\u0022:\u00222gl1g\u0022,\u0022text\u0022:\u0022Groups: Groups\u0022,\u0022type\u0022:\u0022unstyled\u0022,\u0022depth\u0022:0,\u0022inlineStyleRanges\u0022:[{\u0022offset\u0022:0,\u0022length\u0022:8,\u0022style\u0022:\u0022BOLD\u0022}],\u0022entityRanges\u0022:[{\u0022offset\u0022:8,\u0022length\u0022:6,\u0022key\u0022:0}],\u0022data\u0022:{}}],\u0022entityMap\u0022:{\u00220\u0022:{\u0022type\u0022:\u0022DATACHIP\u0022,\u0022mutability\u0022:\u0022IMMUTABLE\u0022,\u0022data\u0022:{\u0022datachip\u0022:{\u0022type\u0022:\u0022userData\u0022,\u0022column\u0022:\u0022groups\u0022,\u0022name\u0022:\u0022Groups\u0022,\u0022subscribeToChanges\u0022:true,\u0022path\u0022:\u0022\u0022}}}}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "47d2daf6-caed-4770-b63f-bef0c07db55d_setValue"
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "c4ba4e9e-65ae-401e-aa50-572f8c459846": {
+          "definitionId": "d1a05031-2152-49be-8cc3-96a4dac06299",
+          "events": {
+            "nodes": [
+              {
+                "category": "event",
+                "key": "onClick",
+                "label": "Click",
+                "outputs": [],
+                "icon": "data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGVuYWJsZS1iYWNrZ3JvdW5kPSJuZXcgMCAwIDI0IDI0IiBoZWlnaHQ9IjI0IiB2aWV3Qm94PSIwIDAgMjQgMjQiIHdpZHRoPSIyNCI\u002BPGc\u002BPHJlY3QgZmlsbD0ibm9uZSIgaGVpZ2h0PSIyNCIgd2lkdGg9IjI0IiB4PSIwIi8\u002BPC9nPjxnPjxnPjxnPjxwYXRoIGQ9Ik05LDExLjI0VjcuNUM5LDYuMTIsMTAuMTIsNSwxMS41LDVTMTQsNi4xMiwxNCw3LjV2My43NGMxLjIxLTAuODEsMi0yLjE4LDItMy43NEMxNiw1LjAxLDEzLjk5LDMsMTEuNSwzUzcsNS4wMSw3LDcuNSBDNyw5LjA2LDcuNzksMTAuNDMsOSwxMS4yNHogTTE4Ljg0LDE1Ljg3bC00LjU0LTIuMjZjLTAuMTctMC4wNy0wLjM1LTAuMTEtMC41NC0wLjExSDEzdi02QzEzLDYuNjcsMTIuMzMsNiwxMS41LDYgUzEwLDYuNjcsMTAsNy41djEwLjc0Yy0zLjYtMC43Ni0zLjU0LTAuNzUtMy42Ny0wLjc1Yy0wLjMxLDAtMC41OSwwLjEzLTAuNzksMC4zM2wtMC43OSwwLjhsNC45NCw0Ljk0IEM5Ljk2LDIzLjgzLDEwLjM0LDI0LDEwLjc1LDI0aDYuNzljMC43NSwwLDEuMzMtMC41NSwxLjQ0LTEuMjhsMC43NS01LjI3YzAuMDEtMC4wNywwLjAyLTAuMTQsMC4wMi0wLjIgQzE5Ljc1LDE2LjYzLDE5LjM3LDE2LjA5LDE4Ljg0LDE1Ljg3eiIvPjwvZz48L2c\u002BPC9nPjwvc3ZnPg==",
+                "disabled": false,
+                "position": [
+                  7,
+                  8
+                ],
+                "nodeId": "4a8a5d64-8143-4c82-bd96-eb6da57a427e",
+                "name": "Click",
+                "map": {}
+              },
+              {
+                "chunkId": "61721138-937c-4c86-8139-16a25e534583",
+                "type": "web",
+                "category": "action",
+                "definitionId": "61721138-937c-4c86-8139-16a25e534583",
+                "key": "get_in_page_value",
+                "label": "Get In Page Value",
+                "inputs": [
+                  {
+                    "required": true,
+                    "options": null,
+                    "helperText": null,
+                    "enabled": null,
+                    "key": "key",
+                    "label": "Key",
+                    "type": "String"
+                  },
+                  {
+                    "required": true,
+                    "options": [
+                      {
+                        "label": "Persistent",
+                        "value": "InPageStore"
+                      },
+                      {
+                        "label": "Session",
+                        "value": "InPageSessionStore"
+                      },
+                      {
+                        "label": "Temporary",
+                        "value": "InPageTempStore"
+                      }
+                    ],
+                    "helperText": null,
+                    "enabled": null,
+                    "key": "storage",
+                    "label": "Storage",
+                    "type": "String"
+                  },
+                  {
+                    "required": false,
+                    "options": null,
+                    "helperText": "Value to be used if no value is present",
+                    "enabled": null,
+                    "key": "fallback",
+                    "label": "Fallback",
+                    "type": "Any"
+                  },
+                  {
+                    "required": true,
+                    "options": [
+                      {
+                        "label": "String",
+                        "value": "String"
+                      },
+                      {
+                        "label": "Number",
+                        "value": "Number"
+                      },
+                      {
+                        "label": "Boolean",
+                        "value": "Boolean"
+                      },
+                      {
+                        "label": "List",
+                        "value": "Array"
+                      },
+                      {
+                        "label": "Any",
+                        "value": "Any"
+                      }
+                    ],
+                    "helperText": null,
+                    "enabled": "!!parameters.fallback \u0026\u0026 !!parameters.write",
+                    "key": "type",
+                    "label": "Type",
+                    "type": "String"
+                  },
+                  {
+                    "required": false,
+                    "options": null,
+                    "helperText": null,
+                    "enabled": "!!parameters.fallback",
+                    "key": "write",
+                    "label": "Write fallback to store",
+                    "type": "Boolean"
+                  }
+                ],
+                "outputs": [
+                  {
+                    "key": "value",
+                    "label": "Value",
+                    "type": "Any"
+                  }
+                ],
+                "icon": "data:image/svg\u002Bxml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgZm9jdXNhYmxlPSJmYWxzZSIgZGF0YS1wcmVmaXg9ImZhcyIgZGF0YS1pY29uPSJkYXRhYmFzZSIgY2xhc3M9InN2Zy1pbmxpbmUtLWZhIGZhLWRhdGFiYXNlIGZhLXctMTQiIHJvbGU9ImltZyIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2aWV3Qm94PSIwIDAgNDQ4IDUxMiI\u002BPHBhdGggZmlsbD0iY3VycmVudENvbG9yIiBkPSJNNDQ4IDczLjE0M3Y0NS43MTRDNDQ4IDE1OS4xNDMgMzQ3LjY2NyAxOTIgMjI0IDE5MlMwIDE1OS4xNDMgMCAxMTguODU3VjczLjE0M0MwIDMyLjg1NyAxMDAuMzMzIDAgMjI0IDBzMjI0IDMyLjg1NyAyMjQgNzMuMTQzek00NDggMTc2djEwMi44NTdDNDQ4IDMxOS4xNDMgMzQ3LjY2NyAzNTIgMjI0IDM1MlMwIDMxOS4xNDMgMCAyNzguODU3VjE3NmM0OC4xMjUgMzMuMTQzIDEzNi4yMDggNDguNTcyIDIyNCA0OC41NzJTMzk5Ljg3NCAyMDkuMTQzIDQ0OCAxNzZ6bTAgMTYwdjEwMi44NTdDNDQ4IDQ3OS4xNDMgMzQ3LjY2NyA1MTIgMjI0IDUxMlMwIDQ3OS4xNDMgMCA0MzguODU3VjMzNmM0OC4xMjUgMzMuMTQzIDEzNi4yMDggNDguNTcyIDIyNCA0OC41NzJTMzk5Ljg3NCAzNjkuMTQzIDQ0OCAzMzZ6Ij48L3BhdGg\u002BPC9zdmc\u002B",
+                "map": {
+                  "key": "showAdvanced",
+                  "storage": "InPageSessionStore",
+                  "fallback": "false"
+                },
+                "position": [
+                  19,
+                  8
+                ],
+                "nodeId": "e3c86ebf-a4e6-49e2-90da-0acbd80e0d01",
+                "name": "Get In Page Value"
+              },
+              {
+                "chunkId": "cbaeab10-733a-4889-a397-5c92e3849162",
+                "type": "web",
+                "category": "action",
+                "definitionId": "cbaeab10-733a-4889-a397-5c92e3849162",
+                "key": "trigger_event_listener",
+                "label": "Trigger Event Listener",
+                "inputs": [
+                  {
+                    "required": false,
+                    "options": null,
+                    "helperText": null,
+                    "enabled": null,
+                    "key": "listenerName",
+                    "label": "Listener Name",
+                    "type": "String"
+                  },
+                  {
+                    "required": false,
+                    "options": null,
+                    "helperText": null,
+                    "enabled": null,
+                    "key": "data",
+                    "label": "Data",
+                    "type": "Any"
+                  }
+                ],
+                "outputs": null,
+                "icon": "data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGVuYWJsZS1iYWNrZ3JvdW5kPSJuZXcgMCAwIDI0IDI0IiBoZWlnaHQ9IjI0IiB2aWV3Qm94PSIwIDAgMjQgMjQiIHdpZHRoPSIyNCI\u002BPGc\u002BPHJlY3QgZmlsbD0ibm9uZSIgaGVpZ2h0PSIyNCIgd2lkdGg9IjI0Ii8\u002BPC9nPjxnPjxnPjxwb2x5Z29uIHBvaW50cz0iMiwyMiAxNiwxNyA3LDgiLz48cGF0aCBkPSJNMTQuNTMsMTIuNTNsNS41OS01LjU5YzAuNDktMC40OSwxLjI4LTAuNDksMS43NywwbDAuNTksMC41OWwxLjA2LTEuMDZsLTAuNTktMC41OWMtMS4wNy0xLjA3LTIuODItMS4wNy0zLjg5LDAgbC01LjU5LDUuNTlMMTQuNTMsMTIuNTN6Ii8\u002BPHBhdGggZD0iTTEwLjA2LDYuODhMOS40Nyw3LjQ3bDEuMDYsMS4wNmwwLjU5LTAuNTljMS4wNy0xLjA3LDEuMDctMi44MiwwLTMuODlsLTAuNTktMC41OUw5LjQ3LDQuNTNsMC41OSwwLjU5IEMxMC41NCw1LjYsMTAuNTQsNi40LDEwLjA2LDYuODh6Ii8\u002BPHBhdGggZD0iTTE3LjA2LDExLjg4bC0xLjU5LDEuNTlsMS4wNiwxLjA2bDEuNTktMS41OWMwLjQ5LTAuNDksMS4yOC0wLjQ5LDEuNzcsMGwxLjYxLDEuNjFsMS4wNi0xLjA2bC0xLjYxLTEuNjEgQzE5Ljg3LDEwLjgxLDE4LjEzLDEwLjgxLDE3LjA2LDExLjg4eiIvPjxwYXRoIGQ9Ik0xNS4wNiw1Ljg4bC0zLjU5LDMuNTlsMS4wNiwxLjA2bDMuNTktMy41OWMxLjA3LTEuMDcsMS4wNy0yLjgyLDAtMy44OWwtMS41OS0xLjU5bC0xLjA2LDEuMDZsMS41OSwxLjU5IEMxNS41NCw0LjYsMTUuNTQsNS40LDE1LjA2LDUuODh6Ii8\u002BPC9nPjwvZz48L3N2Zz4=",
+                "map": {
+                  "listenerName": "$$eventListenerNameToggle@eyJ0eXBlIjoiZXZlbnRMaXN0ZW5lciIsImNvbXBvbmVudCI6IjRhOTcxMjA4LTE0YmEtNDY1MC1hZGQwLTdmY2RhNTEwMDJlOSIsIm9wdGlvbk5hbWUiOiJldmVudExpc3RlbmVyTmFtZVRvZ2dsZSJ9:eventListenerNameToggle$$"
+                },
+                "position": [
+                  13,
+                  15
+                ],
+                "nodeId": "cf0af3d9-e892-4c0b-bb11-a2b4f8523d81",
+                "name": "Trigger Event Listener (Toggle Transition)"
+              },
+              {
+                "chunkId": "3eafce57-25bc-4d9d-af4a-0d622cf4d83d",
+                "type": "web",
+                "category": "action",
+                "definitionId": "3eafce57-25bc-4d9d-af4a-0d622cf4d83d",
+                "key": "set_component_property",
+                "label": "Set Component Property",
+                "inputs": [
+                  {
+                    "required": true,
+                    "options": null,
+                    "helperText": null,
+                    "enabled": null,
+                    "key": "property",
+                    "label": "Component Property",
+                    "type": "AppComponentProperty"
+                  }
+                ],
+                "outputs": null,
+                "icon": "data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGhlaWdodD0iMjRweCIgdmlld0JveD0iMCAwIDI0IDI0IiB3aWR0aD0iMjRweCIgZmlsbD0iIzAwMDAwMCI\u002BPHBhdGggZD0iTTAgMGgyNHYyNEgwVjB6IiBmaWxsPSJub25lIi8\u002BPHBhdGggZD0iTTMgMTd2Mmg2di0ySDN6TTMgNXYyaDEwVjVIM3ptMTAgMTZ2LTJoOHYtMmgtOHYtMmgtMnY2aDJ6TTcgOXYySDN2Mmg0djJoMlY5SDd6bTE0IDR2LTJIMTF2MmgxMHptLTYtNGgyVjdoNFY1aC00VjNoLTJ2NnoiLz48L3N2Zz4=",
+                "map": {
+                  "property": {
+                    "componentName": "Show_Advanced_Button",
+                    "path": "label",
+                    "value": "Show Advanced"
+                  }
+                },
+                "position": [
+                  37,
+                  4
+                ],
+                "nodeId": "3b77dee4-0c5e-4eae-89a8-9c5ff28a93ee",
+                "name": "Set Component Property"
+              },
+              {
+                "category": "exclusive",
+                "key": "exclusive",
+                "label": "Exclusive",
+                "icon": "data:image/svg\u002Bxml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBzdGFuZGFsb25lPSJubyI/Pgo8IURPQ1RZUEUgc3ZnIFBVQkxJQyAiLS8vVzNDLy9EVEQgU1ZHIDEuMS8vRU4iICJodHRwOi8vd3d3LnczLm9yZy9HcmFwaGljcy9TVkcvMS4xL0RURC9zdmcxMS5kdGQiID4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2ZXJzaW9uPSIxLjEiIHZpZXdCb3g9Ii0xMCAwIDQxNCA0MDQiPgogIDxnIHRyYW5zZm9ybT0ibWF0cml4KDEgMCAwIC0xIDAgNDA0KSI\u002BCiAgIDxwYXRoIGZpbGw9ImN1cnJlbnRDb2xvciIKZD0iTTI3MyAzMjFsNDggLTQ4bC03MSAtNzFsNzEgLTcxbC00OCAtNDhsLTcxIDcxbC03MSAtNzFsLTQ4IDQ4bDcxIDcxbC03MSA3MWw0OCA0OGw3MSAtNzF6IiAvPgogIDwvZz4KCjwvc3ZnPgo=",
+                "position": [
+                  26,
+                  8
+                ],
+                "nodeId": "5a932fd2-0f24-4f97-9549-478704500900",
+                "name": "Exclusive",
+                "map": {}
+              },
+              {
+                "chunkId": "3fd837b9-083d-43c4-9288-f9db31fb3866",
+                "type": "web",
+                "category": "action",
+                "definitionId": "3fd837b9-083d-43c4-9288-f9db31fb3866",
+                "key": "set_in_page_value",
+                "label": "Set In Page Value",
+                "inputs": [
+                  {
+                    "required": false,
+                    "options": [
+                      {
+                        "label": "Persistent",
+                        "value": "Persistent"
+                      },
+                      {
+                        "label": "Session",
+                        "value": "Session"
+                      },
+                      {
+                        "label": "Temporary",
+                        "value": "Temporary"
+                      }
+                    ],
+                    "helperText": null,
+                    "enabled": null,
+                    "key": "storage",
+                    "label": "Storage",
+                    "type": "String"
+                  },
+                  {
+                    "required": false,
+                    "options": null,
+                    "helperText": null,
+                    "enabled": null,
+                    "key": "key",
+                    "label": "Key",
+                    "type": "IPV"
+                  },
+                  {
+                    "required": false,
+                    "options": null,
+                    "helperText": null,
+                    "enabled": null,
+                    "key": "value",
+                    "label": "Value",
+                    "type": "Any"
+                  },
+                  {
+                    "required": false,
+                    "options": [
+                      {
+                        "label": "String",
+                        "value": "String"
+                      },
+                      {
+                        "label": "Number",
+                        "value": "Number"
+                      },
+                      {
+                        "label": "Boolean",
+                        "value": "Boolean"
+                      },
+                      {
+                        "label": "List",
+                        "value": "Array"
+                      },
+                      {
+                        "label": "Any",
+                        "value": "Any"
+                      }
+                    ],
+                    "helperText": null,
+                    "enabled": null,
+                    "key": "type",
+                    "label": "Type",
+                    "type": "String"
+                  }
+                ],
+                "outputs": null,
+                "icon": "data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCI\u002BDQogIDxwYXRoIGQ9Ik0xMiAyYy0yLjMxIDAtNC40MDQuMzQtNi4wMDguOTQxLS44MDIuMzAxLTEuNDg3LjY2NC0yLjAyNyAxLjE0M1MzIDUuMjI1IDMgNnYxMmMwIC43NzUuNDI1IDEuNDM3Ljk2NSAxLjkxNi41NC40NzkgMS4yMjUuODQyIDIuMDI3IDEuMTQzQzcuNTk2IDIxLjY1OSA5LjY5IDIyIDEyIDIyYy4xNzggMCAuMzQ2LS4wMTYuNTIxLS4wMmE2IDYgMCAwIDEtMS4xOC0yLjAwNWMtMS44MzktLjA2Mi0zLjQ5NS0uMzU3LTQuNjQ4LS43OS0uNjQ1LS4yNDItMS4xMy0uNTI2LTEuNC0uNzY1QzUuMDIzIDE4LjE4IDUgMTguMDU0IDUgMTh2LTMuMzljLjMwOS4xNjIuNjM0LjMxNC45OTIuNDQ5IDEuNDUyLjU0NCAzLjMxNi44NiA1LjM2Ny45MThhNiA2IDAgMCAxIDEuMTk4LTEuOTk4Yy0uMTg4LjAwNS0uMzY2LjAyMS0uNTU3LjAyMS0yLjEwOCAwLTQuMDE2LS4zMy01LjMwNy0uODE0LS42NDUtLjI0My0xLjEzLS41MjctMS40LS43NjZDNS4wMjMgMTIuMTggNSAxMi4wNTQgNSAxMlY4LjYxYy4zMDkuMTYyLjYzNC4zMTQuOTkyLjQ0OUM3LjU5NiA5LjY1OSA5LjY5IDEwIDEyIDEwczQuNDA0LS4zNCA2LjAwOC0uOTQxYTguMzkgOC4zOSAwIDAgMCAuOTkyLS40NXYzLjc0M2E2IDYgMCAwIDEgMiAxLjE4M1Y2YzAtLjc3NS0uNDI1LTEuNDM3LS45NjUtMS45MTYtLjU0LS40NzktMS4yMjUtLjg0Mi0yLjAyNy0xLjE0M0MxNi40MDQgMi4zNDEgMTQuMzEgMiAxMiAyem0wIDJjMi4xMDggMCA0LjAxNi4zMyA1LjMwNy44MTQuNjQ1LjI0MyAxLjEzLjUyNyAxLjQuNzY2LjI3LjI0LjI5My4zNjYuMjkzLjQyIDAgLjA1NC0uMDIzLjE4LS4yOTMuNDItLjI3LjIzOS0uNzU1LjUyMy0xLjQuNzY2QzE2LjAxNiA3LjY3IDE0LjEwNyA4IDEyIDhjLTIuMTA4IDAtNC4wMTYtLjMzLTUuMzA3LS44MTQtLjY0NS0uMjQzLTEuMTMtLjUyNy0xLjQtLjc2NkM1LjAyMyA2LjE4IDUgNi4wNTQgNSA2YzAtLjA1NC4wMjMtLjE4LjI5My0uNDIuMjctLjIzOS43NTUtLjUyMyAxLjQtLjc2NkM3Ljk4NCA0LjMzIDkuODkzIDQgMTIgNHptNCAxMHYzaC0zdjJoM3YzaDJ2LTNoM3YtMmgtM3YtM2gtMnoiLz4NCjwvc3ZnPg0K",
+                "map": {
+                  "storage": "Session",
+                  "key": "showAdvanced",
+                  "value": "false",
+                  "type": "Boolean"
+                },
+                "position": [
+                  47,
+                  4
+                ],
+                "nodeId": "12c0bd34-1a5b-4f66-81cd-08a8151d3939",
+                "name": "Set In Page Value"
+              },
+              {
+                "chunkId": "3eafce57-25bc-4d9d-af4a-0d622cf4d83d",
+                "type": "web",
+                "category": "action",
+                "definitionId": "3eafce57-25bc-4d9d-af4a-0d622cf4d83d",
+                "key": "set_component_property",
+                "label": "Set Component Property",
+                "inputs": [
+                  {
+                    "required": true,
+                    "options": null,
+                    "helperText": null,
+                    "enabled": null,
+                    "key": "property",
+                    "label": "Component Property",
+                    "type": "AppComponentProperty"
+                  }
+                ],
+                "outputs": null,
+                "icon": "data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGhlaWdodD0iMjRweCIgdmlld0JveD0iMCAwIDI0IDI0IiB3aWR0aD0iMjRweCIgZmlsbD0iIzAwMDAwMCI\u002BPHBhdGggZD0iTTAgMGgyNHYyNEgwVjB6IiBmaWxsPSJub25lIi8\u002BPHBhdGggZD0iTTMgMTd2Mmg2di0ySDN6TTMgNXYyaDEwVjVIM3ptMTAgMTZ2LTJoOHYtMmgtOHYtMmgtMnY2aDJ6TTcgOXYySDN2Mmg0djJoMlY5SDd6bTE0IDR2LTJIMTF2MmgxMHptLTYtNGgyVjdoNFY1aC00VjNoLTJ2NnoiLz48L3N2Zz4=",
+                "map": {
+                  "property": {
+                    "componentName": "Show_Advanced_Button",
+                    "path": "label",
+                    "value": "Hide Advanced"
+                  }
+                },
+                "position": [
+                  37,
+                  11
+                ],
+                "nodeId": "34811eb9-64d6-4108-b5da-0c4b57dd627c",
+                "name": "Set Component Property"
+              },
+              {
+                "chunkId": "3fd837b9-083d-43c4-9288-f9db31fb3866",
+                "type": "web",
+                "category": "action",
+                "definitionId": "3fd837b9-083d-43c4-9288-f9db31fb3866",
+                "key": "set_in_page_value",
+                "label": "Set In Page Value",
+                "inputs": [
+                  {
+                    "required": false,
+                    "options": [
+                      {
+                        "label": "Persistent",
+                        "value": "Persistent"
+                      },
+                      {
+                        "label": "Session",
+                        "value": "Session"
+                      },
+                      {
+                        "label": "Temporary",
+                        "value": "Temporary"
+                      }
+                    ],
+                    "helperText": null,
+                    "enabled": null,
+                    "key": "storage",
+                    "label": "Storage",
+                    "type": "String"
+                  },
+                  {
+                    "required": false,
+                    "options": null,
+                    "helperText": null,
+                    "enabled": null,
+                    "key": "key",
+                    "label": "Key",
+                    "type": "IPV"
+                  },
+                  {
+                    "required": false,
+                    "options": null,
+                    "helperText": null,
+                    "enabled": null,
+                    "key": "value",
+                    "label": "Value",
+                    "type": "Any"
+                  },
+                  {
+                    "required": false,
+                    "options": [
+                      {
+                        "label": "String",
+                        "value": "String"
+                      },
+                      {
+                        "label": "Number",
+                        "value": "Number"
+                      },
+                      {
+                        "label": "Boolean",
+                        "value": "Boolean"
+                      },
+                      {
+                        "label": "List",
+                        "value": "Array"
+                      },
+                      {
+                        "label": "Any",
+                        "value": "Any"
+                      }
+                    ],
+                    "helperText": null,
+                    "enabled": null,
+                    "key": "type",
+                    "label": "Type",
+                    "type": "String"
+                  }
+                ],
+                "outputs": null,
+                "icon": "data:image/svg\u002Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCI\u002BDQogIDxwYXRoIGQ9Ik0xMiAyYy0yLjMxIDAtNC40MDQuMzQtNi4wMDguOTQxLS44MDIuMzAxLTEuNDg3LjY2NC0yLjAyNyAxLjE0M1MzIDUuMjI1IDMgNnYxMmMwIC43NzUuNDI1IDEuNDM3Ljk2NSAxLjkxNi41NC40NzkgMS4yMjUuODQyIDIuMDI3IDEuMTQzQzcuNTk2IDIxLjY1OSA5LjY5IDIyIDEyIDIyYy4xNzggMCAuMzQ2LS4wMTYuNTIxLS4wMmE2IDYgMCAwIDEtMS4xOC0yLjAwNWMtMS44MzktLjA2Mi0zLjQ5NS0uMzU3LTQuNjQ4LS43OS0uNjQ1LS4yNDItMS4xMy0uNTI2LTEuNC0uNzY1QzUuMDIzIDE4LjE4IDUgMTguMDU0IDUgMTh2LTMuMzljLjMwOS4xNjIuNjM0LjMxNC45OTIuNDQ5IDEuNDUyLjU0NCAzLjMxNi44NiA1LjM2Ny45MThhNiA2IDAgMCAxIDEuMTk4LTEuOTk4Yy0uMTg4LjAwNS0uMzY2LjAyMS0uNTU3LjAyMS0yLjEwOCAwLTQuMDE2LS4zMy01LjMwNy0uODE0LS42NDUtLjI0My0xLjEzLS41MjctMS40LS43NjZDNS4wMjMgMTIuMTggNSAxMi4wNTQgNSAxMlY4LjYxYy4zMDkuMTYyLjYzNC4zMTQuOTkyLjQ0OUM3LjU5NiA5LjY1OSA5LjY5IDEwIDEyIDEwczQuNDA0LS4zNCA2LjAwOC0uOTQxYTguMzkgOC4zOSAwIDAgMCAuOTkyLS40NXYzLjc0M2E2IDYgMCAwIDEgMiAxLjE4M1Y2YzAtLjc3NS0uNDI1LTEuNDM3LS45NjUtMS45MTYtLjU0LS40NzktMS4yMjUtLjg0Mi0yLjAyNy0xLjE0M0MxNi40MDQgMi4zNDEgMTQuMzEgMiAxMiAyem0wIDJjMi4xMDggMCA0LjAxNi4zMyA1LjMwNy44MTQuNjQ1LjI0MyAxLjEzLjUyNyAxLjQuNzY2LjI3LjI0LjI5My4zNjYuMjkzLjQyIDAgLjA1NC0uMDIzLjE4LS4yOTMuNDItLjI3LjIzOS0uNzU1LjUyMy0xLjQuNzY2QzE2LjAxNiA3LjY3IDE0LjEwNyA4IDEyIDhjLTIuMTA4IDAtNC4wMTYtLjMzLTUuMzA3LS44MTQtLjY0NS0uMjQzLTEuMTMtLjUyNy0xLjQtLjc2NkM1LjAyMyA2LjE4IDUgNi4wNTQgNSA2YzAtLjA1NC4wMjMtLjE4LjI5My0uNDIuMjctLjIzOS43NTUtLjUyMyAxLjQtLjc2NkM3Ljk4NCA0LjMzIDkuODkzIDQgMTIgNHptNCAxMHYzaC0zdjJoM3YzaDJ2LTNoM3YtMmgtM3YtM2gtMnoiLz4NCjwvc3ZnPg0K",
+                "map": {
+                  "storage": "Session",
+                  "key": "showAdvanced",
+                  "value": "true",
+                  "type": "Boolean"
+                },
+                "position": [
+                  46,
+                  11
+                ],
+                "nodeId": "a1851e39-7e7e-4596-8216-d3f90a0960ba",
+                "name": "Set In Page Value"
+              }
+            ],
+            "links": [
+              {
+                "from": "4a8a5d64-8143-4c82-bd96-eb6da57a427e",
+                "to": "cf0af3d9-e892-4c0b-bb11-a2b4f8523d81",
+                "id": "291854b6-13ed-4c05-85c2-45744745379c"
+              },
+              {
+                "from": "cf0af3d9-e892-4c0b-bb11-a2b4f8523d81",
+                "to": "e3c86ebf-a4e6-49e2-90da-0acbd80e0d01",
+                "id": "14aa7b7a-405c-4e0b-b675-f3840a3fe23b"
+              },
+              {
+                "from": "34811eb9-64d6-4108-b5da-0c4b57dd627c",
+                "to": "a1851e39-7e7e-4596-8216-d3f90a0960ba",
+                "id": "9969bba8-ba04-4014-97dd-4ca73504c5c0"
+              },
+              {
+                "from": "3b77dee4-0c5e-4eae-89a8-9c5ff28a93ee",
+                "to": "12c0bd34-1a5b-4f66-81cd-08a8151d3939",
+                "id": "41cce098-7261-4fb3-8e36-c149a7f78f52"
+              },
+              {
+                "from": "e3c86ebf-a4e6-49e2-90da-0acbd80e0d01",
+                "to": "5a932fd2-0f24-4f97-9549-478704500900",
+                "id": "c8cb7c71-8bfb-4a96-b141-e98dc1684e56"
+              },
+              {
+                "from": "5a932fd2-0f24-4f97-9549-478704500900",
+                "to": "3b77dee4-0c5e-4eae-89a8-9c5ff28a93ee",
+                "id": "d96377c8-d3f4-4271-9ca0-b56c21e18ffd",
+                "condition": "$$value\u002Be3c86ebf-a4e6-49e2-90da-0acbd80e0d01:Value - Get In Page Value$$"
+              },
+              {
+                "from": "5a932fd2-0f24-4f97-9549-478704500900",
+                "to": "34811eb9-64d6-4108-b5da-0c4b57dd627c",
+                "id": "87dd8c31-0511-45b3-b201-4715517ee9d3",
+                "condition": "$$value\u002Be3c86ebf-a4e6-49e2-90da-0acbd80e0d01:Value - Get In Page Value$$===false"
+              }
+            ]
+          },
+          "id": "c4ba4e9e-65ae-401e-aa50-572f8c459846",
+          "name": "Show_Advanced_Button",
+          "slots": {},
+          "options": {
+            "label": [
+              {
+                "kind": "text",
+                "text": "Show Advanced"
+              }
+            ],
+            "color": "primary",
+            "variant": "outlined",
+            "openModal": false,
+            "fullWidth": false,
+            "size": "small",
+            "disableElevation": false,
+            "square": false,
+            "eventListenerName": "c4ba4e9e-65ae-401e-aa50-572f8c459846_toggleDisabled",
+            "disabled": false,
+            "invertDisabledVal": false
+          },
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "w-40"
+            ]
+          },
+          "style": {
+            "fontWeight": "normal"
+          }
+        },
+        "4a971208-14ba-4650-add0-7fcda51002e9": {
+          "definitionId": "de8f3ce2-6c0d-41a8-96d5-67058555e0ce",
+          "id": "4a971208-14ba-4650-add0-7fcda51002e9",
+          "name": "Transition_sWqJ",
+          "slots": {
+            "root": [
+              "47d2daf6-caed-4770-b63f-bef0c07db55d"
+            ]
+          },
+          "options": {
+            "transitionName": "collapse",
+            "collapsedHeight": 0,
+            "timeout": 500,
+            "direction": "down",
+            "transitionOnIn": false,
+            "appear": false,
+            "eventListenerNameToggle": "4a971208-14ba-4650-add0-7fcda51002e9_toggleTransition",
+            "eventListenerNameSet": "4a971208-14ba-4650-add0-7fcda51002e9_setTransition",
+            "mountOnEnter": true,
+            "unmountOnExit": true
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          },
+          "style": {
+            "fontWeight": "normal"
+          }
+        },
+        "2c39f065-58e1-4fd1-b903-7aa130d38dd8": {
+          "definitionId": "503baa9f-7d16-4115-9265-b59576aa1d6f",
+          "id": "2c39f065-58e1-4fd1-b903-7aa130d38dd8",
+          "name": "Text_kVFZ",
+          "slots": {},
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022:[{\u0022key\u0022:\u002272tse\u0022,\u0022text\u0022:\u0022User ID: User ID\u0022,\u0022type\u0022:\u0022unstyled\u0022,\u0022depth\u0022:0,\u0022inlineStyleRanges\u0022:[{\u0022offset\u0022:0,\u0022length\u0022:8,\u0022style\u0022:\u0022CUSTOM_FONT_WEIGHT_700\u0022}],\u0022entityRanges\u0022:[{\u0022offset\u0022:9,\u0022length\u0022:7,\u0022key\u0022:0}],\u0022data\u0022:{}},{\u0022key\u0022:\u0022b9041\u0022,\u0022text\u0022:\u0022Name: Username\u0022,\u0022type\u0022:\u0022unstyled\u0022,\u0022depth\u0022:0,\u0022inlineStyleRanges\u0022:[{\u0022offset\u0022:0,\u0022length\u0022:5,\u0022style\u0022:\u0022CUSTOM_FONT_WEIGHT_700\u0022}],\u0022entityRanges\u0022:[{\u0022offset\u0022:6,\u0022length\u0022:8,\u0022key\u0022:1}],\u0022data\u0022:{}}],\u0022entityMap\u0022:{\u00220\u0022:{\u0022type\u0022:\u0022DATACHIP\u0022,\u0022mutability\u0022:\u0022IMMUTABLE\u0022,\u0022data\u0022:{\u0022datachip\u0022:{\u0022type\u0022:\u0022userData\u0022,\u0022column\u0022:\u0022id\u0022,\u0022name\u0022:\u0022User ID\u0022,\u0022subscribeToChanges\u0022:true,\u0022path\u0022:\u0022\u0022}}},\u00221\u0022:{\u0022type\u0022:\u0022DATACHIP\u0022,\u0022mutability\u0022:\u0022IMMUTABLE\u0022,\u0022data\u0022:{\u0022datachip\u0022:{\u0022type\u0022:\u0022userData\u0022,\u0022column\u0022:\u0022username\u0022,\u0022name\u0022:\u0022Username\u0022,\u0022subscribeToChanges\u0022:true,\u0022path\u0022:\u0022\u0022}}}}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "2c39f065-58e1-4fd1-b903-7aa130d38dd8_setValue"
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "19a554c0-7bf0-48f0-9056-f5a03338d367": {
+          "definitionId": "503baa9f-7d16-4115-9265-b59576aa1d6f",
+          "id": "19a554c0-7bf0-48f0-9056-f5a03338d367",
+          "name": "Text_sPlL",
+          "slots": {},
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022:[{\u0022key\u0022:\u00221hgvf\u0022,\u0022text\u0022:\u0022Reset Password\u0022,\u0022type\u0022:\u0022header-five\u0022,\u0022depth\u0022:0,\u0022inlineStyleRanges\u0022:[],\u0022entityRanges\u0022:[],\u0022data\u0022:{}}],\u0022entityMap\u0022:{}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "19a554c0-7bf0-48f0-9056-f5a03338d367_setValue"
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "6373441e-b2f4-41d5-a536-ed2110533b8f": {
+          "definitionId": "55275662-edbf-4fad-9116-2dcfaf9e1d04",
+          "id": "6373441e-b2f4-41d5-a536-ed2110533b8f",
+          "name": "Form Layout_DfZz",
+          "slots": {
+            "form": [
+              "724cb1a6-c21c-4f0e-8bf4-5cb4972be7ae",
+              "b4fba655-31a7-401d-b874-3a483e5f158b",
+              "21089969-2114-4d21-9bef-f7966d5f06f0",
+              "33fc0911-5dfc-454e-8bfa-2e07bdb749d4"
+            ]
+          },
+          "options": {
+            "datastoreFormFields": [],
+            "ipvKeys": [],
+            "successMessage": "Form submitted.",
+            "errorMessage": "Failed to submit form.",
+            "openOnSubmit": false,
+            "openModal": false,
+            "formType": "change-password",
+            "datastoreVariablePrefix": "",
+            "userInfoInputKey": "",
+            "blankFormValuesAfterSubmission": true,
+            "ipvPrefix": "",
+            "ipvOnChange": true,
+            "storageType": "Persistent",
+            "formContextListenerName": "6373441e-b2f4-41d5-a536-ed2110533b8f_formContext"
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          },
+          "style": {
+            "fontWeight": "normal"
+          }
+        },
+        "724cb1a6-c21c-4f0e-8bf4-5cb4972be7ae": {
+          "definitionId": "0d94b001-1d4a-4402-b17c-30679aaea575",
+          "id": "724cb1a6-c21c-4f0e-8bf4-5cb4972be7ae",
+          "name": "Text Field_xbqa",
+          "slots": {},
+          "options": {
+            "label": [
+              {
+                "kind": "text",
+                "text": "Old Password"
+              }
+            ],
+            "fieldType": "password",
+            "required": false,
+            "rows": 3,
+            "defaultValue": "",
+            "disabled": false,
+            "eventListenerName": "724cb1a6-c21c-4f0e-8bf4-5cb4972be7ae_setValue",
+            "validationRegex": "",
+            "errorMessage": "Error",
+            "debouncedOnChange": false,
+            "debounceDelay": 200,
+            "margin": "dense",
+            "variable": "old-password"
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          },
+          "style": {
+            "fontWeight": "normal"
+          }
+        },
+        "b4fba655-31a7-401d-b874-3a483e5f158b": {
+          "definitionId": "0d94b001-1d4a-4402-b17c-30679aaea575",
+          "id": "b4fba655-31a7-401d-b874-3a483e5f158b",
+          "name": "Text Field_pSuT",
+          "slots": {},
+          "options": {
+            "label": [
+              {
+                "kind": "text",
+                "text": "New Password"
+              }
+            ],
+            "fieldType": "password",
+            "required": false,
+            "rows": 3,
+            "defaultValue": "",
+            "disabled": false,
+            "eventListenerName": "b4fba655-31a7-401d-b874-3a483e5f158b_setValue",
+            "validationRegex": "",
+            "errorMessage": "Error",
+            "debouncedOnChange": false,
+            "debounceDelay": 200,
+            "margin": "dense",
+            "variable": "new-password"
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          },
+          "style": {
+            "fontWeight": "normal"
+          }
+        },
+        "21089969-2114-4d21-9bef-f7966d5f06f0": {
+          "definitionId": "0d94b001-1d4a-4402-b17c-30679aaea575",
+          "id": "21089969-2114-4d21-9bef-f7966d5f06f0",
+          "name": "Text Field_gDCP",
+          "slots": {},
+          "options": {
+            "label": [
+              {
+                "kind": "text",
+                "text": "Confirm New Password"
+              }
+            ],
+            "fieldType": "password",
+            "required": false,
+            "rows": 3,
+            "defaultValue": "",
+            "disabled": false,
+            "eventListenerName": "21089969-2114-4d21-9bef-f7966d5f06f0_setValue",
+            "validationRegex": "",
+            "errorMessage": "Error",
+            "debouncedOnChange": false,
+            "debounceDelay": 200,
+            "margin": "dense",
+            "variable": "new-password-confirm"
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          },
+          "style": {
+            "fontWeight": "normal"
+          }
+        },
+        "33fc0911-5dfc-454e-8bfa-2e07bdb749d4": {
+          "definitionId": "a1b5e976-531f-446d-9914-6615d6723d2d",
+          "id": "33fc0911-5dfc-454e-8bfa-2e07bdb749d4",
+          "name": "Submit Button_VsSX",
+          "slots": {},
+          "options": {
+            "label": [
+              {
+                "kind": "text",
+                "text": "Change Password"
+              }
+            ],
+            "color": "primary",
+            "variant": "contained",
+            "fullWidth": true
+          },
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "my-2",
+              "mx-0"
+            ]
+          },
+          "style": {
+            "fontWeight": "normal"
+          }
+        }
+      },
+      "viewports": {
+        "414": [
+          {
+            "op": "remove",
+            "path": "/6373441e-b2f4-41d5-a536-ed2110533b8f/options/dynamicId"
+          },
+          {
+            "op": "remove",
+            "path": "/6373441e-b2f4-41d5-a536-ed2110533b8f/options/userInfoChip"
+          }
+        ],
+        "768": [
+          {
+            "op": "remove",
+            "path": "/6373441e-b2f4-41d5-a536-ed2110533b8f/options/dynamicId"
+          },
+          {
+            "op": "remove",
+            "path": "/6373441e-b2f4-41d5-a536-ed2110533b8f/options/userInfoChip"
+          }
+        ],
+        "1280": [
+          {
+            "op": "remove",
+            "path": "/6373441e-b2f4-41d5-a536-ed2110533b8f/options/dynamicId"
+          },
+          {
+            "op": "remove",
+            "path": "/6373441e-b2f4-41d5-a536-ed2110533b8f/options/userInfoChip"
+          }
+        ],
+        "1440": []
+      }
+    },
+    "parameters": [],
+    "deleted": false,
+    "version": "0.0.0",
+    "workspaceId": "aa657e8d-1349-4e54-a337-61ea8e915bba",
+    "resourceId": "d7811b4b-92be-430d-8807-890effd6de86",
+    "name": "My Account"
+  }
+}

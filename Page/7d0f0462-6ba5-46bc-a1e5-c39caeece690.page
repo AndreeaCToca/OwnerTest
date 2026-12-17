@@ -1,0 +1,338 @@
+{
+  "metadata": {
+    "id": "7d0f0462-6ba5-46bc-a1e5-c39caeece690",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "pageId": "7d0f0462-6ba5-46bc-a1e5-c39caeece690",
+    "dashBoardId": "6b23a30ba0481e9943759e87",
+    "title": "login",
+    "layout": {
+      "version": "2",
+      "rootComponentId": "72d3be9a-1ac7-4392-8a4c-deef378cd990",
+      "components": {
+        "72d3be9a-1ac7-4392-8a4c-deef378cd990": {
+          "definitionId": "@tocabot/app/page-root",
+          "id": "72d3be9a-1ac7-4392-8a4c-deef378cd990",
+          "options": {},
+          "slots": {
+            "root": [
+              "234c6035-5368-4071-8138-38cf9369cc64"
+            ]
+          },
+          "classes": {
+            "root": []
+          }
+        },
+        "234c6035-5368-4071-8138-38cf9369cc64": {
+          "definitionId": "09e81fb3-2102-4f65-94f9-b710ce98facf",
+          "id": "234c6035-5368-4071-8138-38cf9369cc64",
+          "name": "Flex Layout_RZQl",
+          "slots": {
+            "root": [
+              "3410dc0d-6557-4a01-aa44-c3c382e4e00a"
+            ]
+          },
+          "options": {
+            "spaceBetween": 0,
+            "align": "stretch",
+            "justify": "center",
+            "direction": 0
+          },
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "m-0",
+              "py-16",
+              "px-6"
+            ]
+          }
+        },
+        "a8ca99b8-7b04-46fd-9f9f-9d492b4a457c": {
+          "definitionId": "b5bbb3b0-7f91-484e-b9b0-9d33213b0aef",
+          "id": "a8ca99b8-7b04-46fd-9f9f-9d492b4a457c",
+          "name": "Form Layout_intE",
+          "slots": {
+            "form": [
+              "bd074150-d291-45a0-affb-1c4da3c66296"
+            ]
+          },
+          "options": {
+            "datastoreFormFields": [],
+            "ipvKeys": [],
+            "successMessage": "Form submitted.",
+            "errorMessage": "Failed to submit form.",
+            "openOnSubmit": false,
+            "openModal": false,
+            "formType": "login",
+            "datastoreVariablePrefix": "",
+            "userInfoInputKey": "",
+            "blankFormValuesAfterSubmission": true,
+            "ipvPrefix": "",
+            "ipvOnChange": true,
+            "storageType": "Persistent",
+            "formContextListenerName": "a8ca99b8-7b04-46fd-9f9f-9d492b4a457c_formContext",
+            "pageId": "__home__"
+          },
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "w-auto"
+            ]
+          },
+          "style": {
+            "fontWeight": "normal"
+          }
+        },
+        "ea278fc5-3988-42f2-9bec-6e0b19dc6a43": {
+          "definitionId": "0d94b001-1d4a-4402-b17c-30679aaea575",
+          "id": "ea278fc5-3988-42f2-9bec-6e0b19dc6a43",
+          "name": "Text Field_izcf",
+          "slots": {},
+          "options": {
+            "label": [
+              {
+                "kind": "text",
+                "text": "Username"
+              }
+            ],
+            "fieldType": "text",
+            "required": true,
+            "rows": 3,
+            "defaultValue": "",
+            "disabled": false,
+            "eventListenerName": "ea278fc5-3988-42f2-9bec-6e0b19dc6a43_setValue",
+            "validationRegex": "",
+            "errorMessage": "Error",
+            "debouncedOnChange": false,
+            "debounceDelay": 200,
+            "variable": "username",
+            "size": "small"
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          },
+          "style": {
+            "fontWeight": "normal"
+          }
+        },
+        "1b4f4a87-fec9-4162-98fa-a1162e38ebfe": {
+          "definitionId": "0d94b001-1d4a-4402-b17c-30679aaea575",
+          "id": "1b4f4a87-fec9-4162-98fa-a1162e38ebfe",
+          "name": "Text Field_xMfv",
+          "slots": {},
+          "options": {
+            "label": [
+              {
+                "kind": "text",
+                "text": "Password"
+              }
+            ],
+            "fieldType": "password",
+            "required": true,
+            "rows": 3,
+            "defaultValue": "",
+            "disabled": false,
+            "eventListenerName": "1b4f4a87-fec9-4162-98fa-a1162e38ebfe_setValue",
+            "validationRegex": "",
+            "errorMessage": "Error",
+            "debouncedOnChange": false,
+            "debounceDelay": 200,
+            "variable": "password",
+            "size": "small"
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          },
+          "style": {
+            "fontWeight": "normal"
+          }
+        },
+        "1da9e1ce-010f-4fa8-b674-5f58fa461caa": {
+          "definitionId": "a1b5e976-531f-446d-9914-6615d6723d2d",
+          "id": "1da9e1ce-010f-4fa8-b674-5f58fa461caa",
+          "name": "login_button",
+          "slots": {},
+          "options": {
+            "label": [
+              {
+                "kind": "text",
+                "text": "Login"
+              }
+            ],
+            "color": "primary",
+            "variant": "outlined",
+            "fullWidth": true
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          },
+          "style": {
+            "fontWeight": "normal"
+          }
+        },
+        "bd074150-d291-45a0-affb-1c4da3c66296": {
+          "definitionId": "09e81fb3-2102-4f65-94f9-b710ce98facf",
+          "id": "bd074150-d291-45a0-affb-1c4da3c66296",
+          "name": "Flex Layout_iIlX",
+          "slots": {
+            "root": [
+              "ea278fc5-3988-42f2-9bec-6e0b19dc6a43",
+              "1b4f4a87-fec9-4162-98fa-a1162e38ebfe",
+              "1da9e1ce-010f-4fa8-b674-5f58fa461caa"
+            ]
+          },
+          "options": {
+            "spaceBetween": 2,
+            "align": "stretch",
+            "justify": "start",
+            "direction": 1
+          },
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "w-auto"
+            ]
+          }
+        },
+        "3410dc0d-6557-4a01-aa44-c3c382e4e00a": {
+          "definitionId": "f216e14a-dc5a-49fd-bf7e-a8dec9b18b66",
+          "id": "3410dc0d-6557-4a01-aa44-c3c382e4e00a",
+          "name": "Paper_ZnJs",
+          "slots": {
+            "root": [
+              "0510c1d7-ceeb-4f4d-9eff-15ee02672820"
+            ]
+          },
+          "options": {
+            "elevation": 1,
+            "square": false,
+            "variant": "elevation"
+          },
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-12",
+              "pb-8",
+              "pl-8",
+              "pr-8"
+            ]
+          }
+        },
+        "5ca7c96e-1420-43ef-a7cb-4535623256fe": {
+          "definitionId": "503baa9f-7d16-4115-9265-b59576aa1d6f",
+          "id": "5ca7c96e-1420-43ef-a7cb-4535623256fe",
+          "name": "Text_BRHr",
+          "slots": {},
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022:[{\u0022key\u0022:\u00223roaf\u0022,\u0022text\u0022:\u0022Login to your account\u0022,\u0022type\u0022:\u0022header-four\u0022,\u0022depth\u0022:0,\u0022inlineStyleRanges\u0022:[],\u0022entityRanges\u0022:[],\u0022data\u0022:{}}],\u0022entityMap\u0022:{}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "5ca7c96e-1420-43ef-a7cb-4535623256fe_setValue"
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "0510c1d7-ceeb-4f4d-9eff-15ee02672820": {
+          "definitionId": "09e81fb3-2102-4f65-94f9-b710ce98facf",
+          "id": "0510c1d7-ceeb-4f4d-9eff-15ee02672820",
+          "name": "Flex Layout_HCnX",
+          "slots": {
+            "root": [
+              "1975a335-7683-4725-979a-a5ae5b972008",
+              "5ca7c96e-1420-43ef-a7cb-4535623256fe",
+              "a8ca99b8-7b04-46fd-9f9f-9d492b4a457c"
+            ]
+          },
+          "options": {
+            "spaceBetween": 6,
+            "align": "stretch",
+            "justify": "start",
+            "direction": 1
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "584d0666-aefc-40fd-83ef-98aa6f8b2a11": {
+          "definitionId": "ee9f72c1-92d0-47a0-8b65-8e93736e8d6d",
+          "id": "584d0666-aefc-40fd-83ef-98aa6f8b2a11",
+          "name": "Icon_eCXQ",
+          "slots": {},
+          "options": {
+            "iconName": "person",
+            "eventListenerName": "584d0666-aefc-40fd-83ef-98aa6f8b2a11_setIconName"
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          },
+          "style": {
+            "fontWeight": "normal",
+            "fontSize": "96px",
+            "color": "#a6a6a6"
+          }
+        },
+        "1975a335-7683-4725-979a-a5ae5b972008": {
+          "definitionId": "09e81fb3-2102-4f65-94f9-b710ce98facf",
+          "id": "1975a335-7683-4725-979a-a5ae5b972008",
+          "name": "Flex Layout_QXWB",
+          "slots": {
+            "root": [
+              "584d0666-aefc-40fd-83ef-98aa6f8b2a11"
+            ]
+          },
+          "options": {
+            "spaceBetween": 0,
+            "align": "center",
+            "justify": "start",
+            "direction": 1
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        }
+      },
+      "viewports": {
+        "414": [],
+        "768": [],
+        "1280": [],
+        "1440": []
+      }
+    },
+    "parameters": [],
+    "deleted": false,
+    "version": "0.0.0",
+    "workspaceId": "aa657e8d-1349-4e54-a337-61ea8e915bba",
+    "resourceId": "7d0f0462-6ba5-46bc-a1e5-c39caeece690",
+    "name": "login"
+  }
+}
