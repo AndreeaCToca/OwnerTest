@@ -1,0 +1,8 @@
+{
+  "datastoreId": "b7fcbce9-ca35-43c2-9133-29c6ad0309ee",
+  "uuid": "01a2833b-a89b-70ac-9d1d-2ff94bb5d60f",
+  "key": "new",
+  "type": "String",
+  "value": "",
+  "isEnvironmentVariable": true
+}
