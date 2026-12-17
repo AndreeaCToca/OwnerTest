@@ -1,0 +1,13 @@
+{
+  "datastoreId": "b7fcbce9-ca35-43c2-9133-29c6ad0309ee",
+  "uuid": "01a28338-f0b7-70c5-bc88-336e639f35d2",
+  "key": "view",
+  "type": "View",
+  "view": {
+    "uuid": "a4cb20c8-9837-4fdc-bd98-2ea9c833e51f",
+    "name": "view",
+    "tableId": "01a2832f-cf01-7583-93b5-613fae27c0ff",
+    "groupBy": null,
+    "having": null
+  }
+}

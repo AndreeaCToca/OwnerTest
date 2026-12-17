@@ -1,0 +1,8 @@
+{
+  "after": "child2_updated",
+  "column": {
+    "id": "01a28330-0dec-72f8-843e-750b4c6a8133.number",
+    "name": "number",
+    "label": "number"
+  }
+}

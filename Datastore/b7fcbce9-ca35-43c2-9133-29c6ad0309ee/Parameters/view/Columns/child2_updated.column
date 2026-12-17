@@ -1,0 +1,8 @@
+{
+  "after": "child2_created",
+  "column": {
+    "id": "01a28330-0dec-72f8-843e-750b4c6a8133.updated",
+    "name": "child2_updated",
+    "label": "child2 Updated"
+  }
+}

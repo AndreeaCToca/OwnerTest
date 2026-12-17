@@ -1,0 +1,15 @@
+{
+  "after": "01a2832f-cf01-7583-93b5-613fae27c0ff.id--01a28330-0dec-72f8-843e-750b4c6a8133.id",
+  "join": {
+    "kind": "join",
+    "joinType": 0,
+    "toTableId": "01a2832d-902f-72f1-b125-fb27ce367a26",
+    "fromJoin": "01a2832f-cf01-7583-93b5-613fae27c0ff.id",
+    "fromJoinTable": "01a2832f-cf01-7583-93b5-613fae27c0ff",
+    "fromJoinTableCol": "id",
+    "toJoin": "01a2832d-902f-72f1-b125-fb27ce367a26.id",
+    "toJoinTable": "01a2832d-902f-72f1-b125-fb27ce367a26",
+    "toJoinTableCol": "id",
+    "toSql": "join \u006001a2832d-902f-72f1-b125-fb27ce367a26\u0060 ON (\u006001a2832f-cf01-7583-93b5-613fae27c0ff\u0060.\u0060id\u0060 = \u006001a2832d-902f-72f1-b125-fb27ce367a26\u0060.\u0060id\u0060) "
+  }
+}
