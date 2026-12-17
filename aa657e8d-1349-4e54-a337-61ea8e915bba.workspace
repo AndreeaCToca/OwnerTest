@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "id": "aa657e8d-1349-4e54-a337-61ea8e915bba",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "id": "aa657e8d-1349-4e54-a337-61ea8e915bba",
+    "accent": "#787939",
+    "route": "ac1712",
+    "description": "test",
+    "cmsEnabled": false,
+    "versioning": true,
+    "workspaceId": "aa657e8d-1349-4e54-a337-61ea8e915bba",
+    "resourceId": "aa657e8d-1349-4e54-a337-61ea8e915bba",
+    "name": "ac1712"
+  }
+}
