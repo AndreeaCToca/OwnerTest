@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "id": "b7fcbce9-ca35-43c2-9133-29c6ad0309ee",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "2.0.0"
+  },
+  "content": {
+    "uuid": "b7fcbce9-ca35-43c2-9133-29c6ad0309ee",
+    "description": "actest",
+    "datastoreType": "Internal",
+    "workspaceId": "aa657e8d-1349-4e54-a337-61ea8e915bba",
+    "resourceId": "b7fcbce9-ca35-43c2-9133-29c6ad0309ee",
+    "name": "datastoreac"
+  }
+}

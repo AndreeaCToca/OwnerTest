@@ -1,0 +1,14 @@
+{
+  "key": "last_Name",
+  "after": "first_Name",
+  "column": {
+    "name": "last_Name",
+    "label": "Last Name",
+    "type": "String",
+    "isPrimaryKey": false,
+    "constraints": {
+      "isUnique": false,
+      "isNotNull": false
+    }
+  }
+}

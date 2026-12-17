@@ -1,0 +1,14 @@
+{
+  "key": "subscription_Date",
+  "after": "email",
+  "column": {
+    "name": "subscription_Date",
+    "label": "Subscription Date",
+    "type": "String",
+    "isPrimaryKey": false,
+    "constraints": {
+      "isUnique": false,
+      "isNotNull": false
+    }
+  }
+}

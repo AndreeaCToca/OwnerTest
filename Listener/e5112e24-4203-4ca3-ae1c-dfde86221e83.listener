@@ -1,0 +1,77 @@
+{
+  "metadata": {
+    "id": "e5112e24-4203-4ca3-ae1c-dfde86221e83",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "listenerId": "e5112e24-4203-4ca3-ae1c-dfde86221e83",
+    "public": false,
+    "apiKeys": [
+      {
+        "name": "DefaultKey",
+        "expirationDate": "2027-12-16T08:43:56Z",
+        "key": "10c86ad0-60ca-4b8c-bf95-fb67411867a8"
+      }
+    ],
+    "inputs": [
+      {
+        "key": "id",
+        "type": "string"
+      },
+      {
+        "key": "index",
+        "type": "String"
+      },
+      {
+        "key": "customer_Id",
+        "type": "String"
+      },
+      {
+        "key": "first_Name",
+        "type": "String"
+      },
+      {
+        "key": "last_Name",
+        "type": "String"
+      },
+      {
+        "key": "company",
+        "type": "String"
+      },
+      {
+        "key": "city",
+        "type": "String"
+      },
+      {
+        "key": "country",
+        "type": "String"
+      },
+      {
+        "key": "phone_1",
+        "type": "String"
+      },
+      {
+        "key": "phone_2",
+        "type": "String"
+      },
+      {
+        "key": "email",
+        "type": "String"
+      },
+      {
+        "key": "subscription_Date",
+        "type": "String"
+      },
+      {
+        "key": "website",
+        "type": "String"
+      }
+    ],
+    "workflowId": "33a606ce-a057-4a98-a343-69ff3e9c20d3",
+    "deactivated": false,
+    "workspaceId": "aa657e8d-1349-4e54-a337-61ea8e915bba",
+    "resourceId": "e5112e24-4203-4ca3-ae1c-dfde86221e83",
+    "name": "update_customers_500000_table_row"
+  }
+}

@@ -1,0 +1,945 @@
+{
+  "metadata": {
+    "id": "68dba1a5-ca77-46bc-a2ee-a9792c6e105a",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "projectId": "1f69abbd-d948-4f37-a61e-3b25f251db8d",
+    "description": "",
+    "botIds": [],
+    "version": 1,
+    "actions": [
+      {
+        "name": "Handle connector body",
+        "type": "Group",
+        "version": "1.2.1",
+        "actionId": "5561274d-09d9-449c-a09e-c5ce12c5ef35",
+        "actionDefinitionActionId": "85dcb3cd-3aa4-44f1-aff0-32f1cdb1c9ff",
+        "disabled": false,
+        "created": "0001-01-01T00:00:00Z",
+        "updated": "0001-01-01T00:00:00Z",
+        "isDeactivated": false,
+        "parameters": [],
+        "actions": [
+          {
+            "name": "Escape body",
+            "type": "AdvancedStringManipulation",
+            "version": "1.0.10",
+            "actionId": "3bb954af-89eb-49d1-9822-93b12f58985e",
+            "actionDefinitionActionId": "45d75fc0-0328-4cdc-843a-8bc4ff8c3941",
+            "disabled": false,
+            "created": "0001-01-01T00:00:00Z",
+            "updated": "0001-01-01T00:00:00Z",
+            "isDeactivated": false,
+            "parameters": [
+              {
+                "key": "inputText",
+                "type": "String",
+                "value": "\u0022$$Body$$\u0022"
+              },
+              {
+                "key": "manipulation",
+                "type": "String",
+                "value": "\u0022replace\u0022"
+              },
+              {
+                "key": "matchText",
+                "type": "Array",
+                "value": "[{\u0022key\u0022:\u0022569c9346-b28c-44fe-b0cd-8a1146a11be7\u0022,\u0022type\u0022:\u0022String\u0022,\u0022value\u0022:\u0022\\\u0022\u0022}]"
+              },
+              {
+                "key": "replaceWith",
+                "type": "String",
+                "value": "\u0022\\\\\\\u0022\u0022"
+              },
+              {
+                "key": "timeout",
+                "type": "Number",
+                "value": "3000"
+              },
+              {
+                "key": "errorOnTimeout",
+                "type": "Boolean",
+                "value": "true"
+              },
+              {
+                "key": "failOnError",
+                "type": "Boolean",
+                "value": "true"
+              },
+              {
+                "key": "redacted",
+                "type": "Boolean",
+                "value": "false"
+              }
+            ],
+            "actions": [],
+            "context": [],
+            "tables": [],
+            "lists": [],
+            "variableMappings": [],
+            "variables": [],
+            "results": [],
+            "logs": [],
+            "status": 0,
+            "breakPoint": "None"
+          },
+          {
+            "name": "If executed by connector",
+            "type": "IfThen",
+            "version": "1.0.8",
+            "actionId": "77a10a0c-eefd-454e-94b1-2e93ded16baf",
+            "actionDefinitionActionId": "05e8cf29-909d-4395-9226-fb0d9d4d8966",
+            "disabled": false,
+            "created": "0001-01-01T00:00:00Z",
+            "updated": "0001-01-01T00:00:00Z",
+            "isDeactivated": false,
+            "parameters": [
+              {
+                "key": "expression",
+                "type": "String",
+                "value": "\u0022\\\u0022$$3bb954af-89eb-49d1-9822-93b12f58985e:result$$\\\u0022 != \\\u0022null\\\u0022\u0022"
+              },
+              {
+                "key": "timeout",
+                "type": "Number",
+                "value": "3000"
+              },
+              {
+                "key": "errorOnTimeout",
+                "type": "Boolean",
+                "value": "true"
+              },
+              {
+                "key": "failOnError",
+                "type": "Boolean",
+                "value": "true"
+              },
+              {
+                "key": "redacted",
+                "type": "Boolean",
+                "value": "false"
+              }
+            ],
+            "actions": [
+              {
+                "name": "Set index value",
+                "type": "VariableSetV2",
+                "version": "1.1.2",
+                "actionId": "9fae7fa5-5dca-4c96-8615-77f1ca823fee",
+                "actionDefinitionActionId": "32b3480c-118e-42ce-99dd-1c25aa93d742",
+                "disabled": false,
+                "created": "0001-01-01T00:00:00Z",
+                "updated": "0001-01-01T00:00:00Z",
+                "isDeactivated": false,
+                "parameters": [
+                  {
+                    "key": "variable",
+                    "type": "String",
+                    "value": "\u0022index\u0022"
+                  },
+                  {
+                    "key": "variableType",
+                    "type": "String",
+                    "value": "\u0022String\u0022"
+                  },
+                  {
+                    "key": "data",
+                    "type": "String",
+                    "value": "\u0022$$Body{$.index}$$\u0022"
+                  },
+                  {
+                    "key": "failOnError",
+                    "type": "Boolean",
+                    "value": "true"
+                  },
+                  {
+                    "key": "redacted",
+                    "type": "Boolean",
+                    "value": "false"
+                  }
+                ],
+                "actions": [],
+                "context": [],
+                "tables": [],
+                "lists": [],
+                "variableMappings": [
+                  {
+                    "actionId": "9fae7fa5-5dca-4c96-8615-77f1ca823fee",
+                    "actionResult": "9fae7fa5-5dca-4c96-8615-77f1ca823fee:index",
+                    "variableName": "index",
+                    "type": "String"
+                  }
+                ],
+                "variables": [],
+                "results": [],
+                "logs": [],
+                "status": 0,
+                "breakPoint": "None"
+              },
+              {
+                "name": "Set customer_Id value",
+                "type": "VariableSetV2",
+                "version": "1.1.2",
+                "actionId": "2546b119-7938-4a53-b063-f696f44c0e11",
+                "actionDefinitionActionId": "32b3480c-118e-42ce-99dd-1c25aa93d742",
+                "disabled": false,
+                "created": "0001-01-01T00:00:00Z",
+                "updated": "0001-01-01T00:00:00Z",
+                "isDeactivated": false,
+                "parameters": [
+                  {
+                    "key": "variable",
+                    "type": "String",
+                    "value": "\u0022customer_Id\u0022"
+                  },
+                  {
+                    "key": "variableType",
+                    "type": "String",
+                    "value": "\u0022String\u0022"
+                  },
+                  {
+                    "key": "data",
+                    "type": "String",
+                    "value": "\u0022$$Body{$.customer_Id}$$\u0022"
+                  },
+                  {
+                    "key": "failOnError",
+                    "type": "Boolean",
+                    "value": "true"
+                  },
+                  {
+                    "key": "redacted",
+                    "type": "Boolean",
+                    "value": "false"
+                  }
+                ],
+                "actions": [],
+                "context": [],
+                "tables": [],
+                "lists": [],
+                "variableMappings": [
+                  {
+                    "actionId": "2546b119-7938-4a53-b063-f696f44c0e11",
+                    "actionResult": "2546b119-7938-4a53-b063-f696f44c0e11:customer_Id",
+                    "variableName": "customer_Id",
+                    "type": "String"
+                  }
+                ],
+                "variables": [],
+                "results": [],
+                "logs": [],
+                "status": 0,
+                "breakPoint": "None"
+              },
+              {
+                "name": "Set first_Name value",
+                "type": "VariableSetV2",
+                "version": "1.1.2",
+                "actionId": "0fcabcac-af77-4ed5-8f86-c6979d3e2f1b",
+                "actionDefinitionActionId": "32b3480c-118e-42ce-99dd-1c25aa93d742",
+                "disabled": false,
+                "created": "0001-01-01T00:00:00Z",
+                "updated": "0001-01-01T00:00:00Z",
+                "isDeactivated": false,
+                "parameters": [
+                  {
+                    "key": "variable",
+                    "type": "String",
+                    "value": "\u0022first_Name\u0022"
+                  },
+                  {
+                    "key": "variableType",
+                    "type": "String",
+                    "value": "\u0022String\u0022"
+                  },
+                  {
+                    "key": "data",
+                    "type": "String",
+                    "value": "\u0022$$Body{$.first_Name}$$\u0022"
+                  },
+                  {
+                    "key": "failOnError",
+                    "type": "Boolean",
+                    "value": "true"
+                  },
+                  {
+                    "key": "redacted",
+                    "type": "Boolean",
+                    "value": "false"
+                  }
+                ],
+                "actions": [],
+                "context": [],
+                "tables": [],
+                "lists": [],
+                "variableMappings": [
+                  {
+                    "actionId": "0fcabcac-af77-4ed5-8f86-c6979d3e2f1b",
+                    "actionResult": "0fcabcac-af77-4ed5-8f86-c6979d3e2f1b:first_Name",
+                    "variableName": "first_Name",
+                    "type": "String"
+                  }
+                ],
+                "variables": [],
+                "results": [],
+                "logs": [],
+                "status": 0,
+                "breakPoint": "None"
+              },
+              {
+                "name": "Set last_Name value",
+                "type": "VariableSetV2",
+                "version": "1.1.2",
+                "actionId": "8c82f7d8-1ad9-49fd-86b1-8b610d242f66",
+                "actionDefinitionActionId": "32b3480c-118e-42ce-99dd-1c25aa93d742",
+                "disabled": false,
+                "created": "0001-01-01T00:00:00Z",
+                "updated": "0001-01-01T00:00:00Z",
+                "isDeactivated": false,
+                "parameters": [
+                  {
+                    "key": "variable",
+                    "type": "String",
+                    "value": "\u0022last_Name\u0022"
+                  },
+                  {
+                    "key": "variableType",
+                    "type": "String",
+                    "value": "\u0022String\u0022"
+                  },
+                  {
+                    "key": "data",
+                    "type": "String",
+                    "value": "\u0022$$Body{$.last_Name}$$\u0022"
+                  },
+                  {
+                    "key": "failOnError",
+                    "type": "Boolean",
+                    "value": "true"
+                  },
+                  {
+                    "key": "redacted",
+                    "type": "Boolean",
+                    "value": "false"
+                  }
+                ],
+                "actions": [],
+                "context": [],
+                "tables": [],
+                "lists": [],
+                "variableMappings": [
+                  {
+                    "actionId": "8c82f7d8-1ad9-49fd-86b1-8b610d242f66",
+                    "actionResult": "8c82f7d8-1ad9-49fd-86b1-8b610d242f66:last_Name",
+                    "variableName": "last_Name",
+                    "type": "String"
+                  }
+                ],
+                "variables": [],
+                "results": [],
+                "logs": [],
+                "status": 0,
+                "breakPoint": "None"
+              },
+              {
+                "name": "Set company value",
+                "type": "VariableSetV2",
+                "version": "1.1.2",
+                "actionId": "820d39d9-c667-4f71-be3a-f11f39b41693",
+                "actionDefinitionActionId": "32b3480c-118e-42ce-99dd-1c25aa93d742",
+                "disabled": false,
+                "created": "0001-01-01T00:00:00Z",
+                "updated": "0001-01-01T00:00:00Z",
+                "isDeactivated": false,
+                "parameters": [
+                  {
+                    "key": "variable",
+                    "type": "String",
+                    "value": "\u0022company\u0022"
+                  },
+                  {
+                    "key": "variableType",
+                    "type": "String",
+                    "value": "\u0022String\u0022"
+                  },
+                  {
+                    "key": "data",
+                    "type": "String",
+                    "value": "\u0022$$Body{$.company}$$\u0022"
+                  },
+                  {
+                    "key": "failOnError",
+                    "type": "Boolean",
+                    "value": "true"
+                  },
+                  {
+                    "key": "redacted",
+                    "type": "Boolean",
+                    "value": "false"
+                  }
+                ],
+                "actions": [],
+                "context": [],
+                "tables": [],
+                "lists": [],
+                "variableMappings": [
+                  {
+                    "actionId": "820d39d9-c667-4f71-be3a-f11f39b41693",
+                    "actionResult": "820d39d9-c667-4f71-be3a-f11f39b41693:company",
+                    "variableName": "company",
+                    "type": "String"
+                  }
+                ],
+                "variables": [],
+                "results": [],
+                "logs": [],
+                "status": 0,
+                "breakPoint": "None"
+              },
+              {
+                "name": "Set city value",
+                "type": "VariableSetV2",
+                "version": "1.1.2",
+                "actionId": "dda05b6e-a3e5-4acd-9f25-37cac85ef47d",
+                "actionDefinitionActionId": "32b3480c-118e-42ce-99dd-1c25aa93d742",
+                "disabled": false,
+                "created": "0001-01-01T00:00:00Z",
+                "updated": "0001-01-01T00:00:00Z",
+                "isDeactivated": false,
+                "parameters": [
+                  {
+                    "key": "variable",
+                    "type": "String",
+                    "value": "\u0022city\u0022"
+                  },
+                  {
+                    "key": "variableType",
+                    "type": "String",
+                    "value": "\u0022String\u0022"
+                  },
+                  {
+                    "key": "data",
+                    "type": "String",
+                    "value": "\u0022$$Body{$.city}$$\u0022"
+                  },
+                  {
+                    "key": "failOnError",
+                    "type": "Boolean",
+                    "value": "true"
+                  },
+                  {
+                    "key": "redacted",
+                    "type": "Boolean",
+                    "value": "false"
+                  }
+                ],
+                "actions": [],
+                "context": [],
+                "tables": [],
+                "lists": [],
+                "variableMappings": [
+                  {
+                    "actionId": "dda05b6e-a3e5-4acd-9f25-37cac85ef47d",
+                    "actionResult": "dda05b6e-a3e5-4acd-9f25-37cac85ef47d:city",
+                    "variableName": "city",
+                    "type": "String"
+                  }
+                ],
+                "variables": [],
+                "results": [],
+                "logs": [],
+                "status": 0,
+                "breakPoint": "None"
+              },
+              {
+                "name": "Set country value",
+                "type": "VariableSetV2",
+                "version": "1.1.2",
+                "actionId": "2ba2ba4e-2c3f-4743-9daa-57390f9b0dec",
+                "actionDefinitionActionId": "32b3480c-118e-42ce-99dd-1c25aa93d742",
+                "disabled": false,
+                "created": "0001-01-01T00:00:00Z",
+                "updated": "0001-01-01T00:00:00Z",
+                "isDeactivated": false,
+                "parameters": [
+                  {
+                    "key": "variable",
+                    "type": "String",
+                    "value": "\u0022country\u0022"
+                  },
+                  {
+                    "key": "variableType",
+                    "type": "String",
+                    "value": "\u0022String\u0022"
+                  },
+                  {
+                    "key": "data",
+                    "type": "String",
+                    "value": "\u0022$$Body{$.country}$$\u0022"
+                  },
+                  {
+                    "key": "failOnError",
+                    "type": "Boolean",
+                    "value": "true"
+                  },
+                  {
+                    "key": "redacted",
+                    "type": "Boolean",
+                    "value": "false"
+                  }
+                ],
+                "actions": [],
+                "context": [],
+                "tables": [],
+                "lists": [],
+                "variableMappings": [
+                  {
+                    "actionId": "2ba2ba4e-2c3f-4743-9daa-57390f9b0dec",
+                    "actionResult": "2ba2ba4e-2c3f-4743-9daa-57390f9b0dec:country",
+                    "variableName": "country",
+                    "type": "String"
+                  }
+                ],
+                "variables": [],
+                "results": [],
+                "logs": [],
+                "status": 0,
+                "breakPoint": "None"
+              },
+              {
+                "name": "Set phone_1 value",
+                "type": "VariableSetV2",
+                "version": "1.1.2",
+                "actionId": "35218a5a-2156-4fab-b034-b4da9d4fe8c4",
+                "actionDefinitionActionId": "32b3480c-118e-42ce-99dd-1c25aa93d742",
+                "disabled": false,
+                "created": "0001-01-01T00:00:00Z",
+                "updated": "0001-01-01T00:00:00Z",
+                "isDeactivated": false,
+                "parameters": [
+                  {
+                    "key": "variable",
+                    "type": "String",
+                    "value": "\u0022phone_1\u0022"
+                  },
+                  {
+                    "key": "variableType",
+                    "type": "String",
+                    "value": "\u0022String\u0022"
+                  },
+                  {
+                    "key": "data",
+                    "type": "String",
+                    "value": "\u0022$$Body{$.phone_1}$$\u0022"
+                  },
+                  {
+                    "key": "failOnError",
+                    "type": "Boolean",
+                    "value": "true"
+                  },
+                  {
+                    "key": "redacted",
+                    "type": "Boolean",
+                    "value": "false"
+                  }
+                ],
+                "actions": [],
+                "context": [],
+                "tables": [],
+                "lists": [],
+                "variableMappings": [
+                  {
+                    "actionId": "35218a5a-2156-4fab-b034-b4da9d4fe8c4",
+                    "actionResult": "35218a5a-2156-4fab-b034-b4da9d4fe8c4:phone_1",
+                    "variableName": "phone_1",
+                    "type": "String"
+                  }
+                ],
+                "variables": [],
+                "results": [],
+                "logs": [],
+                "status": 0,
+                "breakPoint": "None"
+              },
+              {
+                "name": "Set phone_2 value",
+                "type": "VariableSetV2",
+                "version": "1.1.2",
+                "actionId": "7bfdd3eb-532c-4ec9-8ff1-e197201c1dca",
+                "actionDefinitionActionId": "32b3480c-118e-42ce-99dd-1c25aa93d742",
+                "disabled": false,
+                "created": "0001-01-01T00:00:00Z",
+                "updated": "0001-01-01T00:00:00Z",
+                "isDeactivated": false,
+                "parameters": [
+                  {
+                    "key": "variable",
+                    "type": "String",
+                    "value": "\u0022phone_2\u0022"
+                  },
+                  {
+                    "key": "variableType",
+                    "type": "String",
+                    "value": "\u0022String\u0022"
+                  },
+                  {
+                    "key": "data",
+                    "type": "String",
+                    "value": "\u0022$$Body{$.phone_2}$$\u0022"
+                  },
+                  {
+                    "key": "failOnError",
+                    "type": "Boolean",
+                    "value": "true"
+                  },
+                  {
+                    "key": "redacted",
+                    "type": "Boolean",
+                    "value": "false"
+                  }
+                ],
+                "actions": [],
+                "context": [],
+                "tables": [],
+                "lists": [],
+                "variableMappings": [
+                  {
+                    "actionId": "7bfdd3eb-532c-4ec9-8ff1-e197201c1dca",
+                    "actionResult": "7bfdd3eb-532c-4ec9-8ff1-e197201c1dca:phone_2",
+                    "variableName": "phone_2",
+                    "type": "String"
+                  }
+                ],
+                "variables": [],
+                "results": [],
+                "logs": [],
+                "status": 0,
+                "breakPoint": "None"
+              },
+              {
+                "name": "Set email value",
+                "type": "VariableSetV2",
+                "version": "1.1.2",
+                "actionId": "4e165a9d-0a1c-4c6c-98f6-37dac28acad0",
+                "actionDefinitionActionId": "32b3480c-118e-42ce-99dd-1c25aa93d742",
+                "disabled": false,
+                "created": "0001-01-01T00:00:00Z",
+                "updated": "0001-01-01T00:00:00Z",
+                "isDeactivated": false,
+                "parameters": [
+                  {
+                    "key": "variable",
+                    "type": "String",
+                    "value": "\u0022email\u0022"
+                  },
+                  {
+                    "key": "variableType",
+                    "type": "String",
+                    "value": "\u0022String\u0022"
+                  },
+                  {
+                    "key": "data",
+                    "type": "String",
+                    "value": "\u0022$$Body{$.email}$$\u0022"
+                  },
+                  {
+                    "key": "failOnError",
+                    "type": "Boolean",
+                    "value": "true"
+                  },
+                  {
+                    "key": "redacted",
+                    "type": "Boolean",
+                    "value": "false"
+                  }
+                ],
+                "actions": [],
+                "context": [],
+                "tables": [],
+                "lists": [],
+                "variableMappings": [
+                  {
+                    "actionId": "4e165a9d-0a1c-4c6c-98f6-37dac28acad0",
+                    "actionResult": "4e165a9d-0a1c-4c6c-98f6-37dac28acad0:email",
+                    "variableName": "email",
+                    "type": "String"
+                  }
+                ],
+                "variables": [],
+                "results": [],
+                "logs": [],
+                "status": 0,
+                "breakPoint": "None"
+              },
+              {
+                "name": "Set subscription_Date value",
+                "type": "VariableSetV2",
+                "version": "1.1.2",
+                "actionId": "a5de2df3-0c8a-45e4-abf5-fd2660d46c04",
+                "actionDefinitionActionId": "32b3480c-118e-42ce-99dd-1c25aa93d742",
+                "disabled": false,
+                "created": "0001-01-01T00:00:00Z",
+                "updated": "0001-01-01T00:00:00Z",
+                "isDeactivated": false,
+                "parameters": [
+                  {
+                    "key": "variable",
+                    "type": "String",
+                    "value": "\u0022subscription_Date\u0022"
+                  },
+                  {
+                    "key": "variableType",
+                    "type": "String",
+                    "value": "\u0022String\u0022"
+                  },
+                  {
+                    "key": "data",
+                    "type": "String",
+                    "value": "\u0022$$Body{$.subscription_Date}$$\u0022"
+                  },
+                  {
+                    "key": "failOnError",
+                    "type": "Boolean",
+                    "value": "true"
+                  },
+                  {
+                    "key": "redacted",
+                    "type": "Boolean",
+                    "value": "false"
+                  }
+                ],
+                "actions": [],
+                "context": [],
+                "tables": [],
+                "lists": [],
+                "variableMappings": [
+                  {
+                    "actionId": "a5de2df3-0c8a-45e4-abf5-fd2660d46c04",
+                    "actionResult": "a5de2df3-0c8a-45e4-abf5-fd2660d46c04:subscription_Date",
+                    "variableName": "subscription_Date",
+                    "type": "String"
+                  }
+                ],
+                "variables": [],
+                "results": [],
+                "logs": [],
+                "status": 0,
+                "breakPoint": "None"
+              },
+              {
+                "name": "Set website value",
+                "type": "VariableSetV2",
+                "version": "1.1.2",
+                "actionId": "65a06466-ebe1-409d-aeb5-5c2a0d92d386",
+                "actionDefinitionActionId": "32b3480c-118e-42ce-99dd-1c25aa93d742",
+                "disabled": false,
+                "created": "0001-01-01T00:00:00Z",
+                "updated": "0001-01-01T00:00:00Z",
+                "isDeactivated": false,
+                "parameters": [
+                  {
+                    "key": "variable",
+                    "type": "String",
+                    "value": "\u0022website\u0022"
+                  },
+                  {
+                    "key": "variableType",
+                    "type": "String",
+                    "value": "\u0022String\u0022"
+                  },
+                  {
+                    "key": "data",
+                    "type": "String",
+                    "value": "\u0022$$Body{$.website}$$\u0022"
+                  },
+                  {
+                    "key": "failOnError",
+                    "type": "Boolean",
+                    "value": "true"
+                  },
+                  {
+                    "key": "redacted",
+                    "type": "Boolean",
+                    "value": "false"
+                  }
+                ],
+                "actions": [],
+                "context": [],
+                "tables": [],
+                "lists": [],
+                "variableMappings": [
+                  {
+                    "actionId": "65a06466-ebe1-409d-aeb5-5c2a0d92d386",
+                    "actionResult": "65a06466-ebe1-409d-aeb5-5c2a0d92d386:website",
+                    "variableName": "website",
+                    "type": "String"
+                  }
+                ],
+                "variables": [],
+                "results": [],
+                "logs": [],
+                "status": 0,
+                "breakPoint": "None"
+              }
+            ],
+            "context": [],
+            "tables": [],
+            "lists": [],
+            "variableMappings": [],
+            "variables": [],
+            "results": [],
+            "logs": [],
+            "status": 0,
+            "breakPoint": "None"
+          }
+        ],
+        "context": [],
+        "tables": [],
+        "lists": [],
+        "variableMappings": [],
+        "variables": [],
+        "results": [],
+        "logs": [],
+        "status": 0,
+        "breakPoint": "None"
+      },
+      {
+        "name": "Add Row to Table",
+        "type": "AddRowToTable",
+        "version": "4.0.1",
+        "actionId": "1d611e7e-d1b0-453f-b078-25ad45286617",
+        "actionDefinitionActionId": "69c7447c-e71a-4849-862f-18e509c0e3bc",
+        "disabled": false,
+        "created": "0001-01-01T00:00:00Z",
+        "updated": "0001-01-01T00:00:00Z",
+        "isDeactivated": false,
+        "parameters": [
+          {
+            "key": "table",
+            "type": "TableV3",
+            "value": "\u0022\u00A3\u00A3!b7fcbce9-ca35-43c2-9133-29c6ad0309ee:customers_500000\u00A3\u00A3\u0022"
+          },
+          {
+            "key": "record",
+            "type": "Record",
+            "value": "{\u0022index\u0022:\u0022$$index$$\u0022,\u0022customer_Id\u0022:\u0022$$customer_Id$$\u0022,\u0022first_Name\u0022:\u0022$$first_Name$$\u0022,\u0022last_Name\u0022:\u0022$$last_Name$$\u0022,\u0022company\u0022:\u0022$$company$$\u0022,\u0022city\u0022:\u0022$$city$$\u0022,\u0022country\u0022:\u0022$$country$$\u0022,\u0022phone_1\u0022:\u0022$$phone_1$$\u0022,\u0022phone_2\u0022:\u0022$$phone_2$$\u0022,\u0022email\u0022:\u0022$$email$$\u0022,\u0022subscription_Date\u0022:\u0022$$subscription_Date$$\u0022,\u0022website\u0022:\u0022$$website$$\u0022}"
+          },
+          {
+            "key": "timeout",
+            "type": "Number",
+            "value": "3000"
+          },
+          {
+            "key": "errorOnTimeout",
+            "type": "Boolean",
+            "value": "true"
+          },
+          {
+            "key": "failOnError",
+            "type": "Boolean",
+            "value": "true"
+          },
+          {
+            "key": "redacted",
+            "type": "Boolean",
+            "value": "false"
+          }
+        ],
+        "actions": [],
+        "context": [],
+        "tables": [],
+        "lists": [],
+        "variableMappings": [],
+        "variables": [],
+        "results": [],
+        "logs": [],
+        "status": 0,
+        "breakPoint": "None"
+      }
+    ],
+    "variableMappings": [
+      {
+        "actionResult": "index",
+        "variableName": "index",
+        "type": "String"
+      },
+      {
+        "actionResult": "customer_Id",
+        "variableName": "customer_Id",
+        "type": "String"
+      },
+      {
+        "actionResult": "first_Name",
+        "variableName": "first_Name",
+        "type": "String"
+      },
+      {
+        "actionResult": "last_Name",
+        "variableName": "last_Name",
+        "type": "String"
+      },
+      {
+        "actionResult": "company",
+        "variableName": "company",
+        "type": "String"
+      },
+      {
+        "actionResult": "city",
+        "variableName": "city",
+        "type": "String"
+      },
+      {
+        "actionResult": "country",
+        "variableName": "country",
+        "type": "String"
+      },
+      {
+        "actionResult": "phone_1",
+        "variableName": "phone_1",
+        "type": "String"
+      },
+      {
+        "actionResult": "phone_2",
+        "variableName": "phone_2",
+        "type": "String"
+      },
+      {
+        "actionResult": "email",
+        "variableName": "email",
+        "type": "String"
+      },
+      {
+        "actionResult": "subscription_Date",
+        "variableName": "subscription_Date",
+        "type": "String"
+      },
+      {
+        "actionResult": "website",
+        "variableName": "website",
+        "type": "String"
+      }
+    ],
+    "outputMappings": [
+      {
+        "outputName": "rowId",
+        "dataChip": "$$1d611e7e-d1b0-453f-b078-25ad45286617:rowId$$",
+        "type": "String"
+      }
+    ],
+    "metaData": [
+      {
+        "key": "inputs",
+        "type": "Array\u003CParameter\u003E",
+        "value": "[{\u0022key\u0022:\u0022index\u0022,\u0022type\u0022:\u0022String\u0022,\u0022value\u0022:null},{\u0022key\u0022:\u0022customer_Id\u0022,\u0022type\u0022:\u0022String\u0022,\u0022value\u0022:null},{\u0022key\u0022:\u0022first_Name\u0022,\u0022type\u0022:\u0022String\u0022,\u0022value\u0022:null},{\u0022key\u0022:\u0022last_Name\u0022,\u0022type\u0022:\u0022String\u0022,\u0022value\u0022:null},{\u0022key\u0022:\u0022company\u0022,\u0022type\u0022:\u0022String\u0022,\u0022value\u0022:null},{\u0022key\u0022:\u0022city\u0022,\u0022type\u0022:\u0022String\u0022,\u0022value\u0022:null},{\u0022key\u0022:\u0022country\u0022,\u0022type\u0022:\u0022String\u0022,\u0022value\u0022:null},{\u0022key\u0022:\u0022phone_1\u0022,\u0022type\u0022:\u0022String\u0022,\u0022value\u0022:null},{\u0022key\u0022:\u0022phone_2\u0022,\u0022type\u0022:\u0022String\u0022,\u0022value\u0022:null},{\u0022key\u0022:\u0022email\u0022,\u0022type\u0022:\u0022String\u0022,\u0022value\u0022:null},{\u0022key\u0022:\u0022subscription_Date\u0022,\u0022type\u0022:\u0022String\u0022,\u0022value\u0022:null},{\u0022key\u0022:\u0022website\u0022,\u0022type\u0022:\u0022String\u0022,\u0022value\u0022:null},{\u0022key\u0022:\u0022Body\u0022,\u0022type\u0022:\u0022String\u0022,\u0022value\u0022:\u0022null\u0022}]"
+      }
+    ],
+    "deleted": false,
+    "activityServiceType": "Stateless",
+    "migratedToBotUuid": false,
+    "workspaceId": "aa657e8d-1349-4e54-a337-61ea8e915bba",
+    "resourceId": "68dba1a5-ca77-46bc-a2ee-a9792c6e105a",
+    "name": "Add customers_500000 table row"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "key": "city",
+  "after": "company",
+  "column": {
+    "name": "city",
+    "label": "City",
+    "type": "String",
+    "isPrimaryKey": false,
+    "constraints": {
+      "isUnique": false,
+      "isNotNull": false
+    }
+  }
+}

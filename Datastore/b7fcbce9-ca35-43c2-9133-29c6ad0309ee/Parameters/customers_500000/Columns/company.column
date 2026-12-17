@@ -1,0 +1,14 @@
+{
+  "key": "company",
+  "after": "last_Name",
+  "column": {
+    "name": "company",
+    "label": "Company",
+    "type": "String",
+    "isPrimaryKey": false,
+    "constraints": {
+      "isUnique": false,
+      "isNotNull": false
+    }
+  }
+}

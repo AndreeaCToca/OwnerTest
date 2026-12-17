@@ -1,0 +1,14 @@
+{
+  "key": "index",
+  "after": "id",
+  "column": {
+    "name": "index",
+    "label": "Index",
+    "type": "String",
+    "isPrimaryKey": false,
+    "constraints": {
+      "isUnique": false,
+      "isNotNull": false
+    }
+  }
+}

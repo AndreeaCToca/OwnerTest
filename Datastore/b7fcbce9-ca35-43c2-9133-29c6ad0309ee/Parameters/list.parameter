@@ -1,0 +1,7 @@
+{
+  "datastoreId": "b7fcbce9-ca35-43c2-9133-29c6ad0309ee",
+  "uuid": "01a2832c-b657-76eb-948b-22498bbb95a6",
+  "key": "list",
+  "type": "Array",
+  "value": "[{\u0022type\u0022:\u0022number\u0022,\u0022key\u0022:\u0022860763cf-aae7-4579-9ed0-26f3cd8d25ee\u0022,\u0022value\u0022:1},{\u0022type\u0022:\u0022number\u0022,\u0022key\u0022:\u0022cff92cbc-01a3-4d85-8ac1-2b0739369677\u0022,\u0022value\u0022:3},{\u0022type\u0022:\u0022number\u0022,\u0022key\u0022:\u0022e6ba5ede-f519-4204-bc2f-fbd501e2e351\u0022,\u0022value\u0022:2},{\u0022type\u0022:\u0022number\u0022,\u0022key\u0022:\u00221a741c4d-65db-48c5-8ba5-0e774e9736d1\u0022,\u0022value\u0022:-3},{\u0022type\u0022:\u0022number\u0022,\u0022key\u0022:\u00223b0c2a6b-db33-43fd-8029-0f7b9ddb9734\u0022,\u0022value\u0022:0}]"
+}

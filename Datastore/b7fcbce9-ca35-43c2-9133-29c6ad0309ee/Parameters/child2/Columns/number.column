@@ -1,0 +1,14 @@
+{
+  "key": "number",
+  "after": "updated",
+  "column": {
+    "name": "number",
+    "label": "number",
+    "type": "number",
+    "isPrimaryKey": false,
+    "constraints": {
+      "isUnique": false,
+      "isNotNull": false
+    }
+  }
+}

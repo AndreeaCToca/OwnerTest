@@ -1,0 +1,14 @@
+{
+  "key": "country",
+  "after": "city",
+  "column": {
+    "name": "country",
+    "label": "Country",
+    "type": "String",
+    "isPrimaryKey": false,
+    "constraints": {
+      "isUnique": false,
+      "isNotNull": false
+    }
+  }
+}

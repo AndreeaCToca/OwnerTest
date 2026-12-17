@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "id": "1492a2c4-e687-4a23-a71d-b43659c1136e",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "listenerId": "1492a2c4-e687-4a23-a71d-b43659c1136e",
+    "public": false,
+    "apiKeys": [
+      {
+        "name": "DefaultKey",
+        "expirationDate": "2027-12-16T08:43:57Z",
+        "key": "d5774ad4-df4d-4b6e-8a0d-9f0a10e32b0b"
+      }
+    ],
+    "inputs": [
+      {
+        "key": "id",
+        "type": "string"
+      }
+    ],
+    "workflowId": "c0805e83-c51e-4af1-963c-711ba818cf68",
+    "deactivated": false,
+    "workspaceId": "aa657e8d-1349-4e54-a337-61ea8e915bba",
+    "resourceId": "1492a2c4-e687-4a23-a71d-b43659c1136e",
+    "name": "delete_customers_500000_table_row"
+  }
+}

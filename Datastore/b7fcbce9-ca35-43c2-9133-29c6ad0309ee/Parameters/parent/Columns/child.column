@@ -1,0 +1,16 @@
+{
+  "key": "child",
+  "after": "string",
+  "column": {
+    "name": "child",
+    "label": "child",
+    "type": "tableV3:child",
+    "isPrimaryKey": false,
+    "foreignKeyTable": "01a2832d-902f-72f1-b125-fb27ce367a26",
+    "constraints": {
+      "isUnique": false,
+      "isNotNull": false
+    },
+    "onDeleteOperation": "None"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "key": "child2",
+  "after": "child",
+  "column": {
+    "name": "child2",
+    "label": "child2",
+    "type": "tableV3Array:child2",
+    "isPrimaryKey": false,
+    "foreignKeyTable": "01a28330-0dec-72f8-843e-750b4c6a8133",
+    "constraints": {
+      "isUnique": false,
+      "isNotNull": false
+    },
+    "onDeleteOperation": "None"
+  }
+}

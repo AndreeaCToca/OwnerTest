@@ -1,0 +1,73 @@
+{
+  "metadata": {
+    "id": "06b539ec-3e11-4709-a848-ab52ecb3bb03",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "listenerId": "06b539ec-3e11-4709-a848-ab52ecb3bb03",
+    "public": false,
+    "apiKeys": [
+      {
+        "name": "DefaultKey",
+        "expirationDate": "2027-12-16T08:43:56Z",
+        "key": "be98ad13-774b-4520-aa31-0957dd5bae1b"
+      }
+    ],
+    "inputs": [
+      {
+        "key": "index",
+        "type": "String"
+      },
+      {
+        "key": "customer_Id",
+        "type": "String"
+      },
+      {
+        "key": "first_Name",
+        "type": "String"
+      },
+      {
+        "key": "last_Name",
+        "type": "String"
+      },
+      {
+        "key": "company",
+        "type": "String"
+      },
+      {
+        "key": "city",
+        "type": "String"
+      },
+      {
+        "key": "country",
+        "type": "String"
+      },
+      {
+        "key": "phone_1",
+        "type": "String"
+      },
+      {
+        "key": "phone_2",
+        "type": "String"
+      },
+      {
+        "key": "email",
+        "type": "String"
+      },
+      {
+        "key": "subscription_Date",
+        "type": "String"
+      },
+      {
+        "key": "website",
+        "type": "String"
+      }
+    ],
+    "workflowId": "81486ea4-cc2e-49f3-b2f3-634b244cc0d8",
+    "deactivated": false,
+    "workspaceId": "aa657e8d-1349-4e54-a337-61ea8e915bba",
+    "resourceId": "06b539ec-3e11-4709-a848-ab52ecb3bb03",
+    "name": "add_customers_500000_table_row"
+  }
+}

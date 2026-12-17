@@ -1,0 +1,14 @@
+{
+  "key": "customer_Id",
+  "after": "index",
+  "column": {
+    "name": "customer_Id",
+    "label": "Customer Id",
+    "type": "String",
+    "isPrimaryKey": false,
+    "constraints": {
+      "isUnique": false,
+      "isNotNull": false
+    }
+  }
+}

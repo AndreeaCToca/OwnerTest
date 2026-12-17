@@ -1,0 +1,14 @@
+{
+  "key": "phone_2",
+  "after": "phone_1",
+  "column": {
+    "name": "phone_2",
+    "label": "Phone 2",
+    "type": "String",
+    "isPrimaryKey": false,
+    "constraints": {
+      "isUnique": false,
+      "isNotNull": false
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "key": "email",
+  "after": "phone_2",
+  "column": {
+    "name": "email",
+    "label": "Email",
+    "type": "String",
+    "isPrimaryKey": false,
+    "constraints": {
+      "isUnique": false,
+      "isNotNull": false
+    }
+  }
+}

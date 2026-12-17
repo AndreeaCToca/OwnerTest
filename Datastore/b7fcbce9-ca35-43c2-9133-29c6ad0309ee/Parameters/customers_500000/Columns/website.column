@@ -1,0 +1,14 @@
+{
+  "key": "website",
+  "after": "subscription_Date",
+  "column": {
+    "name": "website",
+    "label": "Website",
+    "type": "String",
+    "isPrimaryKey": false,
+    "constraints": {
+      "isUnique": false,
+      "isNotNull": false
+    }
+  }
+}

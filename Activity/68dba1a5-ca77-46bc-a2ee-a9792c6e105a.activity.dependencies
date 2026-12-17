@@ -1,0 +1,31 @@
+{
+  "dependencies": {
+    "actionDetails": [
+      {
+        "definitionId": "85dcb3cd-3aa4-44f1-aff0-32f1cdb1c9ff",
+        "name": "Group",
+        "version": "1.2.1"
+      },
+      {
+        "definitionId": "45d75fc0-0328-4cdc-843a-8bc4ff8c3941",
+        "name": "Text Manipulation",
+        "version": "1.0.10"
+      },
+      {
+        "definitionId": "05e8cf29-909d-4395-9226-fb0d9d4d8966",
+        "name": "If Then",
+        "version": "1.0.8"
+      },
+      {
+        "definitionId": "32b3480c-118e-42ce-99dd-1c25aa93d742",
+        "name": "Set Variable",
+        "version": "1.1.2"
+      },
+      {
+        "definitionId": "69c7447c-e71a-4849-862f-18e509c0e3bc",
+        "name": "Add Row to Table",
+        "version": "4.0.1"
+      }
+    ]
+  }
+}

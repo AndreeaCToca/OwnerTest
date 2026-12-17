@@ -1,0 +1,14 @@
+{
+  "key": "first_Name",
+  "after": "customer_Id",
+  "column": {
+    "name": "first_Name",
+    "label": "First Name",
+    "type": "String",
+    "isPrimaryKey": false,
+    "constraints": {
+      "isUnique": false,
+      "isNotNull": false
+    }
+  }
+}

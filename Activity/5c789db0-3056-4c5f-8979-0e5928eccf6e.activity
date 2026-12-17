@@ -1,0 +1,95 @@
+{
+  "metadata": {
+    "id": "5c789db0-3056-4c5f-8979-0e5928eccf6e",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "projectId": "1f69abbd-d948-4f37-a61e-3b25f251db8d",
+    "description": "",
+    "botIds": [],
+    "version": 1,
+    "actions": [
+      {
+        "name": "Delete Table Row(s)",
+        "type": "DeleteRows",
+        "version": "4.0.0",
+        "actionId": "650ed78c-549f-48bc-a4bf-796d5e8636ab",
+        "actionDefinitionActionId": "abbddef1-36a3-4b55-a0ad-50a5aff07f9c",
+        "disabled": false,
+        "created": "0001-01-01T00:00:00Z",
+        "updated": "0001-01-01T00:00:00Z",
+        "isDeactivated": false,
+        "parameters": [
+          {
+            "key": "table",
+            "type": "TableV3",
+            "value": "\u0022\u00A3\u00A3!b7fcbce9-ca35-43c2-9133-29c6ad0309ee:customers_500000\u00A3\u00A3\u0022"
+          },
+          {
+            "key": "queryString",
+            "type": "Query",
+            "value": "[{\u0022field\u0022:\u0022id\u0022,\u0022operator\u0022:\u0022=\u0022,\u0022value\u0022:\u0022$$id$$\u0022}]"
+          },
+          {
+            "key": "timeout",
+            "type": "Number",
+            "value": "3000"
+          },
+          {
+            "key": "errorOnTimeout",
+            "type": "Boolean",
+            "value": "true"
+          },
+          {
+            "key": "failOnError",
+            "type": "Boolean",
+            "value": "true"
+          },
+          {
+            "key": "redacted",
+            "type": "Boolean",
+            "value": "false"
+          }
+        ],
+        "actions": [],
+        "context": [],
+        "tables": [],
+        "lists": [],
+        "variableMappings": [],
+        "variables": [],
+        "results": [],
+        "logs": [],
+        "status": 0,
+        "breakPoint": "None"
+      }
+    ],
+    "variableMappings": [
+      {
+        "actionResult": "id",
+        "variableName": "id",
+        "type": "string"
+      }
+    ],
+    "outputMappings": [
+      {
+        "outputName": "result",
+        "dataChip": "$$650ed78c-549f-48bc-a4bf-796d5e8636ab:result$$",
+        "type": "String"
+      }
+    ],
+    "metaData": [
+      {
+        "key": "inputs",
+        "type": "Array\u003CParameter\u003E",
+        "value": "[{\u0022key\u0022:\u0022id\u0022,\u0022type\u0022:\u0022string\u0022,\u0022value\u0022:null}]"
+      }
+    ],
+    "deleted": false,
+    "activityServiceType": "Stateless",
+    "migratedToBotUuid": false,
+    "workspaceId": "aa657e8d-1349-4e54-a337-61ea8e915bba",
+    "resourceId": "5c789db0-3056-4c5f-8979-0e5928eccf6e",
+    "name": "Delete customers_500000 table row"
+  }
+}
